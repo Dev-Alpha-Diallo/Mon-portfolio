@@ -110,8 +110,36 @@ document.querySelectorAll('.project-card').forEach((card) => {
     caption: thumb.dataset.caption,
   }));
 
+  // L'image principale de la carte ouvre aussi la visionneuse ; si elle n'a pas de vignette,
+  // elle est ajoutée en tête de la série et les vignettes sont décalées d'un rang
+  const mainImage = card.querySelector('.project-image');
+  let offset = 0;
+  let mainIndex = -1;
+  if (mainImage) {
+    const src = mainImage.getAttribute('src');
+    mainIndex = images.findIndex((image) => image.full === src);
+    if (mainIndex === -1) {
+      images.unshift({ full: src, caption: mainImage.dataset.caption || mainImage.alt });
+      mainIndex = 0;
+      offset = 1;
+    }
+  }
+
   thumbs.forEach((thumb, index) => {
-    thumb.addEventListener('click', () => openLightbox(images, index, thumb));
+    thumb.addEventListener('click', () => openLightbox(images, index + offset, thumb));
+  });
+
+  if (!mainImage) return;
+  mainImage.tabIndex = 0;
+  mainImage.setAttribute('role', 'button');
+  mainImage.setAttribute('aria-label', `Agrandir : ${mainImage.alt}`);
+  const openMain = () => openLightbox(images, mainIndex, mainImage);
+  mainImage.addEventListener('click', openMain);
+  mainImage.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      openMain();
+    }
   });
 });
 

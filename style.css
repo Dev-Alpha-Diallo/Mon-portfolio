@@ -855,6 +855,15 @@ header {
   background: var(--surface-2);
 }
 
+.project-image[role="button"] {
+  cursor: zoom-in;
+}
+
+.project-image:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
 .project-body {
   grid-column: 2;
   min-width: 0;
@@ -883,28 +892,37 @@ header {
   font-weight: 600;
 }
 
-.project-results {
+/* Trois métriques clés par projet */
+.project-metrics {
   display: grid;
-  gap: 0.45rem;
-  margin-top: 1rem;
-  padding: 0.9rem 1rem;
-  border-left: 3px solid var(--accent);
-  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin-top: 1.1rem;
+}
+
+.project-metrics li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid var(--accent-line);
+  border-radius: var(--radius-sm);
   background: var(--accent-soft);
 }
 
-.project-results li {
-  position: relative;
-  padding-left: 1.4rem;
-  font-size: 0.9rem;
+.project-metrics strong {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--accent-hover);
 }
 
-.project-results li::before {
-  content: "✓";
-  position: absolute;
-  left: 0;
-  font-weight: 700;
-  color: var(--accent);
+.project-metrics span {
+  font-size: 0.8rem;
+  line-height: 1.35;
+  color: var(--muted);
 }
 
 .project-meta {
@@ -943,30 +961,108 @@ header {
   border-color: var(--accent);
 }
 
+.project-links {
+  align-items: baseline;
+}
+
+.project-code {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--dim);
+}
+
+.section-lead .project-link {
+  margin-left: 0.35rem;
+  font-size: inherit;
+  white-space: nowrap;
+}
+
 .project-gallery {
   grid-column: 1 / -1;
-  margin-top: 1.5rem;
+  margin-top: 1.4rem;
   padding-top: 1.2rem;
   border-top: 1px solid var(--border);
 }
 
-.project-gallery-label {
-  margin-bottom: 0.6rem;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--dim);
-}
-
-.gallery-thumbs + .project-gallery-label {
-  margin-top: 1.1rem;
+/* 3 captures visibles, les autres derrière « Voir toutes les captures » */
+.project-gallery > .gallery-thumbs {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .gallery-thumbs {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
   gap: 0.6rem;
+}
+
+.gallery-more {
+  margin-top: 0.8rem;
+}
+
+.gallery-more summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--accent);
+  cursor: pointer;
+  list-style: none;
+}
+
+.gallery-more summary::-webkit-details-marker {
+  display: none;
+}
+
+.gallery-more summary::after {
+  content: "▾";
+  transition: transform 0.2s ease;
+}
+
+.gallery-more[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.gallery-more summary:hover {
+  color: var(--accent-hover);
+}
+
+.gallery-more > .gallery-thumbs {
+  margin-top: 0.8rem;
+}
+
+/* Autres réalisations & TP : cartes compactes sur deux colonnes */
+.projects-grid--compact {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.project-card--compact {
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  padding: 1.25rem;
+  box-shadow: none;
+}
+
+.project-card--compact .project-body {
+  grid-column: 1;
+}
+
+.project-card--compact .project-body h3 {
+  font-size: 1.1rem;
+}
+
+.project-card--compact .project-body > p {
+  font-size: 0.9rem;
+}
+
+.project-card--compact .project-gallery {
+  margin-top: 1rem;
+  padding-top: 1rem;
+}
+
+.project-card--compact .project-gallery > .gallery-thumbs {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .gallery-thumb {
@@ -1425,6 +1521,7 @@ footer {
   .about-grid,
   .skills-grid,
   .videos-grid,
+  .projects-grid--compact,
   .contact-panel {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -1644,12 +1741,26 @@ footer {
     font-size: 0.88rem;
   }
 
-  .project-results {
-    padding: 0.75rem 0.8rem;
+  /* Métriques empilées : valeur à gauche, libellé à droite */
+  .project-metrics {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.4rem;
   }
 
-  .project-results li {
-    font-size: 0.85rem;
+  .project-metrics li {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 0.6rem;
+    padding: 0.55rem 0.75rem;
+  }
+
+  .project-metrics strong {
+    flex-shrink: 0;
+    font-size: 1rem;
+  }
+
+  .project-card--compact {
+    padding: 0.9rem;
   }
 
   .project-gallery {
@@ -1658,7 +1769,7 @@ footer {
   }
 
   .gallery-thumbs {
-    grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
     gap: 0.4rem;
   }
 

@@ -44,7 +44,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261215f">
+<link rel="stylesheet" href="style.css?v=20261215g">
 
 <!-- Données structurées Schema.org : identité + projets, pour le rich snippet Google -->
 <script type="application/ld+json">
@@ -156,7 +156,6 @@
             <li><a href="#apropos">À propos</a></li>
             <li><a href="#competences">Compétences</a></li>
             <li><a href="#projets">Projets</a></li>
-            <li><a href="#temoignages">Témoignages</a></li>
             <li><a href="#videos">Vidéos</a></li>
             <li><a href="#contact" class="nav-cta">Me contacter</a></li>
         </ul>
@@ -171,13 +170,13 @@
             <div class="hero-copy fade-in">
                 <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>Disponible pour un stage, une alternance ou un emploi</p>
                 <h1>Alpha Oumar Diallo<span class="hero-sub">Je développe des applications <em>et</em> j'administre l'infrastructure qui les fait tourner.</span></h1>
-                <p class="lead">Étudiant en Master 1 Systèmes d'Information à l'UFR SATIC (Université Alioune Diop de Bambey). Développeur full-stack web et mobile, administrateur systèmes, cloud AWS et DevOps. Lead technique sur Douane Enchères SN, cofondateur & CTO de SamaAmicale et créateur de Sy Veto : trois applications en production.</p>
+                <p class="lead">Étudiant en Master 1 Systèmes d'Information (UADB). Lead technique de Douane Enchères SN, cofondateur & CTO de SamaAmicale et créateur de Sy Veto : trois applications en production.</p>
                 <div class="hero-actions">
                     <a href="#projets" class="button">Voir mes projets</a>
                     <details class="cv-menu">
                         <summary class="button-secondary">Télécharger mon CV <span class="cv-menu-caret" aria-hidden="true">▾</span></summary>
                         <div class="cv-menu-list">
-                        <a href="assets/cv/versions/CV-Alpha-Oumar-Diallo-FullStack.pdf" download="CV-Alpha-Oumar-Diallo-FullStack.pdf"><strong>Développeur Full-Stack</strong><span>Web et mobile : Next.js, Laravel, React Native</span></a>
+                        <a href="assets/cv/versions/CV-Alpha-Oumar-Diallo-FullStack.pdf" download="CV-Alpha-Oumar-Diallo-FullStack.pdf"><strong>Développeur Full-Stack</strong><span>Web, mobile et desktop : Next.js, Laravel, Flutter</span></a>
                         <a href="assets/cv/versions/CV-Alpha-Oumar-Diallo-DBA.pdf" download="CV-Alpha-Oumar-Diallo-DBA.pdf"><strong>Administrateur de bases de données</strong><span>Oracle, PostgreSQL, MySQL, MariaDB</span></a>
                         <a href="assets/cv/versions/CV-Alpha-Oumar-Diallo-Systemes-Cloud.pdf" download="CV-Alpha-Oumar-Diallo-Systemes-Cloud.pdf"><strong>Administrateur Systèmes et Cloud</strong><span>Linux, AWS, sauvegarde et PRA</span></a>
                         </div>
@@ -185,9 +184,9 @@
                 </div>
                 <dl class="hero-stats">
                     <div><dt>3</dt><dd>applications en production</dd></div>
-                    <div><dt>7,2 s</dt><dd>coupure max. lors de la perte d'une VM sur AWS</dd></div>
-                    <div><dt>89 s</dt><dd>pour restaurer une base à la seconde près</dd></div>
-                    <div><dt>13 k</dt><dd>abonnés à « Mr Alpha », ma communauté tech</dd></div>
+                    <div><dt>7,2 s</dt><dd>de coupure max. à la perte d'une VM (AWS)</dd></div>
+                    <div><dt>89 s</dt><dd>pour restaurer une base à la seconde</dd></div>
+                    <div><dt>13 k</dt><dd>abonnés à « Mr Alpha »</dd></div>
                 </dl>
             </div>
             <figure class="hero-portrait fade-in">
@@ -195,7 +194,7 @@
                 <figcaption><strong>Alpha Oumar Diallo</strong><span>Master SI · Full-Stack · Cloud & Systèmes</span></figcaption>
             </figure>
             <div class="hero-panel fade-in">
-                <div class="terminal" role="img" aria-label="Terminal présentant le profil : développeur full-stack et administrateur systèmes et cloud, lead technique de Douane Enchères SN et CTO de SamaAmicale">
+                <div class="terminal" role="img" aria-label="Terminal présentant le profil : développeur full-stack et administrateur systèmes et cloud, lead technique de Douane Enchères SN, CTO de SamaAmicale et créateur de Sy Veto">
                     <div class="terminal-bar" aria-hidden="true">
                         <span></span><span></span><span></span>
                         <p>alpha@uadb: ~</p>
@@ -214,6 +213,7 @@ Alpha Oumar Diallo · Master 1 SI · UADB
 <span class="t-ok">●</span> alpha.service · <span class="t-ok">active (running)</span>
   ├─ Douane Enchères SN   <span class="t-dim">lead technique</span>
   ├─ SamaAmicale          <span class="t-dim">cofondateur · CTO</span>
+  ├─ Sy Veto              <span class="t-dim">créateur</span>
   └─ Bambey / Thiès, Sénégal
 <span class="t-prompt">alpha@uadb:~$</span> <span class="t-cursor"></span></pre>
                 </div>
@@ -227,28 +227,23 @@ Alpha Oumar Diallo · Master 1 SI · UADB
             <div class="section-head fade-in"><span class="section-index">01</span><h2 class="section-title">À propos</h2><p class="section-lead">Mon parcours, ma formation et ce qui guide mon travail.</p></div>
             <div class="about-grid">
                 <div class="about-text fade-in">
-                    <p>Étudiant en Master 1 Systèmes d'Information à l'UFR SATIC (UADB), je travaille sur deux volets complémentaires. En développement, je conçois des applications web et mobiles de bout en bout : modélisation BDD, interfaces Figma, développement et sécurité applicative. En administration, je déploie et exploite leur infrastructure : migration vers AWS avec haute disponibilité, stratégies de sauvegarde testées sous Linux, réseau et pare-feu.</p>
-                    <p>Je suis lead technique sur deux projets en production : Douane Enchères SN, plateforme d'enchères gouvernementale pour la Douane sénégalaise, et SamaAmicale, SaaS national pour les amicales étudiantes dont je suis cofondateur et CTO. En parallèle, j'anime « Mr Alpha », une communauté de 13 000 abonnés où je partage des contenus autour du développement et des architectures techniques.</p>
+                    <p>Étudiant en Master 1 Systèmes d'Information à l'UFR SATIC (UADB), je travaille sur deux volets complémentaires. En développement, je conçois des applications web, mobiles et desktop de bout en bout : modélisation des données, maquettes, code et sécurité applicative. En administration, je déploie et exploite leur infrastructure : cloud AWS haute disponibilité, sauvegardes testées sous Linux, réseau et pare-feu.</p>
+                    <p>Trois de mes applications sont en production : Douane Enchères SN, plateforme d'enchères de la Douane sénégalaise dont j'ai été lead technique ; SamaAmicale, SaaS pour les amicales étudiantes dont je suis cofondateur et CTO ; Sy Veto, logiciel de caisse utilisé par une pharmacie vétérinaire en Guinée. En parallèle, j'anime « Mr Alpha », une communauté tech de 13 000 abonnés.</p>
                 </div>
                 <div class="about-aside fade-in">
                     <div class="about-highlight">
                         <h3>Formation</h3>
-                        <p class="formation-note">Licence obtenue avec <strong>mention</strong>. Toutes les matières validées en première session, aucun rattrapage sur l'ensemble du cursus.</p>
                         <ul>
                             <li><strong>Master 1 Systèmes d'Information</strong>, UFR SATIC, UADB (en cours, 2026-2027)</li>
-                            <li>Licence DAA, UFR SATIC, UADB (2025-2026)</li>
+                            <li><strong>Licence DAA</strong>, UFR SATIC, UADB (obtenue en 2026, avec mention)</li>
                             <li>Baccalauréat série S, Lycée Malick Sy de Thiès (2022)</li>
                             <li>BFEM, CEM Mbour 2 (2018)</li>
                         </ul>
-                        <p class="formation-note">Au programme du Master 1 SI : technologies cloud, virtualisation et cloud computing, administration de bases de données et bases de données réparties, administration systèmes et réseaux, concepts de la sécurité, systèmes répartis, architecture orientée services, POO avancée, intelligence artificielle et analyse de données, développement mobile.</p>
+                        <p class="formation-note">Licence validée sans aucun rattrapage. Au programme du Master : cloud et virtualisation, administration de bases de données, systèmes et réseaux, sécurité, systèmes répartis, IA et analyse de données.</p>
                     </div>
                     <div class="about-highlight">
                         <h3>Mr Alpha</h3>
-                        <ul>
-                            <li>Communauté technique de plus de 13 000 abonnés</li>
-                            <li>Contenus autour du développement web, mobile et des architectures logicielles</li>
-                            <li>Partage d'expérience à partir de projets réels (Douane Enchères SN, SamaAmicale, cloud AWS, administration Linux...)</li>
-                        </ul>
+                        <p class="formation-note">Communauté tech de plus de 13 000 abonnés : je partage des contenus sur le développement et les architectures, à partir de projets réels.</p>
                     </div>
                 </div>
             </div>
@@ -258,435 +253,301 @@ Alpha Oumar Diallo · Master 1 SI · UADB
     <!-- Compétences -->
     <section class="section section-alt" id="competences">
         <div class="container">
-            <div class="section-head fade-in"><span class="section-index">02</span><h2 class="section-title">Compétences</h2><p class="section-lead">Deux volets complémentaires : développer les applications et administrer l'infrastructure qui les fait tourner.</p></div>
-            <h3 class="group-title fade-in">Développement</h3>
-                <p class="group-intro fade-in">Conception et réalisation d'applications web et mobiles, de la base de données à l'interface.</p>
-                <div class="skills-grid">
-                    <div class="skill-card fade-in">
-                    <h3>Frontend</h3>
-                    <p>Interfaces web et mobiles modernes, typées et performantes.</p>
+            <div class="section-head fade-in"><span class="section-index">02</span><h2 class="section-title">Compétences</h2><p class="section-lead">Quatre domaines, avec les outils que j'utilise sur des projets réels.</p></div>
+            <div class="skills-grid">
+                <div class="skill-card fade-in">
+                    <h3>Développement Full-Stack Web & Mobile</h3>
+                    <p>Applications web, mobiles et desktop, de l'API à l'interface.</p>
                     <div class="skill-tags">
-                        <span class="tag">Next.js 16</span>
-                        <span class="tag">React 19</span>
+                        <span class="tag">Next.js</span>
+                        <span class="tag">React</span>
                         <span class="tag">TypeScript</span>
-                        <span class="tag">React Native (Expo SDK 57)</span>
-                        <span class="tag">Flutter</span>
-                        <span class="tag">Tailwind CSS</span>
-                        <span class="tag">CSS Modules</span>
-                        <span class="tag">Alpine.js</span>
-                    </div>
-                </div>
-                    <div class="skill-card fade-in">
-                    <h3>Backend</h3>
-                    <p>APIs, temps réel et logique métier robustes.</p>
-                    <div class="skill-tags">
                         <span class="tag">Node.js</span>
-                        <span class="tag">Laravel 11</span>
-                        <span class="tag">PHP 8</span>
-                        <span class="tag">Python / Django</span>
-                        <span class="tag">Java (POO)</span>
-                        <span class="tag">API REST</span>
-                        <span class="tag">WebSocket (Socket.io)</span>
-                    </div>
-                </div>
-                    <div class="skill-card fade-in">
-                    <h3>Data & IA (Python)</h3>
-                    <p>Traitement, analyse de données et premiers modèles d'intelligence artificielle.</p>
-                    <div class="skill-tags">
+                        <span class="tag">Laravel / PHP</span>
+                        <span class="tag">Flutter (Dart)</span>
+                        <span class="tag">React Native (Expo)</span>
+                        <span class="tag">Socket.io</span>
                         <span class="tag">Python</span>
-                        <span class="tag">Traitement et analyse de données</span>
-                        <span class="tag">Intelligence artificielle</span>
-                        <span class="tag">Algorithmique avancée & complexité</span>
-                    </div>
-                </div>
-                <div class="skill-card fade-in">
-                    <h3>Génie logiciel & architecture</h3>
-                    <p>Concevoir des systèmes d'entreprise robustes et maintenables.</p>
-                    <div class="skill-tags">
-                        <span class="tag">Méthodologies de développement</span>
-                        <span class="tag">POO avancée</span>
-                        <span class="tag">Architecture orientée services (SOA)</span>
-                        <span class="tag">Systèmes répartis</span>
-                        <span class="tag">Applications d'entreprise</span>
-                        <span class="tag">Développement ERP</span>
-                    </div>
-                </div>
-                <div class="skill-card fade-in">
-                    <h3>Bases de données</h3>
-                    <p>Modélisation et persistance des données.</p>
-                    <div class="skill-tags">
-                        <span class="tag">PostgreSQL</span>
-                        <span class="tag">MySQL</span>
-                        <span class="tag">MariaDB</span>
-                        <span class="tag">Prisma ORM</span>
-                        <span class="tag">Eloquent</span>
-                        <span class="tag">Supabase</span>
-                    </div>
-                </div>
-                    <div class="skill-card fade-in">
-                    <h3>UI/UX & Maquettage</h3>
-                    <p>Conception d'interfaces claires, accessibles et adaptées au responsive design.</p>
-                    <div class="skill-tags">
                         <span class="tag">Figma</span>
-                        <span class="tag">Prototypage</span>
-                        <span class="tag">Responsive design</span>
-                        <span class="tag">CSS Modules</span>
                     </div>
                 </div>
-                    <div class="skill-card fade-in">
-                    <h3>Intégrations</h3>
-                    <p>Paiement, biométrie, emailing et automatisation.</p>
+                <div class="skill-card fade-in">
+                    <h3>Cloud AWS & DevOps</h3>
+                    <p>Migration, haute disponibilité, supervision et déploiement.</p>
                     <div class="skill-tags">
-                        <span class="tag">CinetPay</span>
-                        <span class="tag">Nodemailer</span>
-                        <span class="tag">Cloudinary</span>
-                        <span class="tag">face-api.js</span>
-                        <span class="tag">Fingerprint.js</span>
-                        <span class="tag">Puppeteer</span>
-                    </div>
-                </div>
-                    <div class="skill-card fade-in">
-                    <h3>Sécurité applicative</h3>
-                    <p>Authentification, autorisation et durcissement applicatif.</p>
-                    <div class="skill-tags">
-                        <span class="tag">NextAuth</span>
-                        <span class="tag">JWT</span>
-                        <span class="tag">RBAC</span>
-                        <span class="tag">Laravel Policies</span>
-                        <span class="tag">CSP/HSTS</span>
-                        <span class="tag">Rate limiting</span>
-                        <span class="tag">IDOR</span>
-                    </div>
-                </div>
-                </div>
-                <h3 class="group-title fade-in">Administration systèmes, réseaux & cloud</h3>
-                <p class="group-intro fade-in">Exploitation, sauvegarde, sécurité des infrastructures et migration vers le cloud.</p>
-                <div class="skills-grid">
-                    <div class="skill-card fade-in">
-                    <h3>Cloud AWS</h3>
-                    <p>Migration d'applications vers AWS (Rehost, Replatform), haute disponibilité et maîtrise des coûts.</p>
-                    <div class="skill-tags">
-                        <span class="tag">EC2 / AMI</span>
+                        <span class="tag">EC2 / Auto Scaling</span>
+                        <span class="tag">ALB</span>
                         <span class="tag">VPC multi-zones</span>
-                        <span class="tag">Auto Scaling + ALB</span>
-                        <span class="tag">RDS MySQL</span>
-                        <span class="tag">S3 / Glacier</span>
-                        <span class="tag">IAM, MFA, Roles Anywhere</span>
-                        <span class="tag">Secrets Manager</span>
-                        <span class="tag">Session Manager</span>
-                        <span class="tag">CloudWatch / SNS</span>
-                        <span class="tag">CloudTrail</span>
-                        <span class="tag">FinOps</span>
-                        <span class="tag">Cloud hybride</span>
+                        <span class="tag">RDS</span>
+                        <span class="tag">S3</span>
+                        <span class="tag">IAM</span>
+                        <span class="tag">CloudWatch</span>
+                        <span class="tag">Git / GitHub</span>
+                        <span class="tag">Nginx</span>
+                        <span class="tag">Cloudflare</span>
                     </div>
                 </div>
-                    <div class="skill-card fade-in">
-                    <h3>Administration Linux & Sauvegarde</h3>
-                    <p>Stratégies de sauvegarde 3-2-1-1-0, restauration testée et chronométrée, résistance aux rançongiciels.</p>
+                <div class="skill-card fade-in">
+                    <h3>Administration Linux, Réseau & Stockage</h3>
+                    <p>Exploitation de serveurs, sauvegarde et filtrage des flux.</p>
                     <div class="skill-tags">
                         <span class="tag">Debian / Ubuntu Server</span>
-                        <span class="tag">BorgBackup (append-only)</span>
-                        <span class="tag">mariadb-backup</span>
-                        <span class="tag">Restauration PITR (binlogs)</span>
-                        <span class="tag">LVM (snapshots, extension à chaud)</span>
-                        <span class="tag">RAID logiciel (mdadm)</span>
-                        <span class="tag">ext4 / XFS, fstab</span>
-                        <span class="tag">Quotas</span>
-                        <span class="tag">Stockage objet S3 (WORM)</span>
-                        <span class="tag">rsync / rrsync</span>
-                        <span class="tag">RPO / RTO</span>
                         <span class="tag">Bash</span>
-                    </div>
-                </div>
-                    <div class="skill-card fade-in">
-                    <h3>Administration de bases de données</h3>
-                    <p>Installation, sécurité, sauvegarde et restauration des SGBD en production.</p>
-                    <div class="skill-tags">
-                        <span class="tag">Oracle (DBA)</span>
-                        <span class="tag">MariaDB / MySQL</span>
-                        <span class="tag">PostgreSQL</span>
-                        <span class="tag">Comptes, rôles et privilèges</span>
-                        <span class="tag">Sauvegarde & restauration</span>
-                        <span class="tag">Bases de données réparties</span>
+                        <span class="tag">systemd</span>
+                        <span class="tag">RAID (mdadm)</span>
+                        <span class="tag">LVM</span>
+                        <span class="tag">BorgBackup</span>
+                        <span class="tag">nftables</span>
+                        <span class="tag">Routage / NAT</span>
+                        <span class="tag">RPO / RTO</span>
                     </div>
                 </div>
                 <div class="skill-card fade-in">
-                    <h3>Réseau</h3>
-                    <p>Routage inter-sites, filtrage et segmentation des flux.</p>
+                    <h3>Bases de données & Sécurité</h3>
+                    <p>Administration des SGBD et sécurité applicative.</p>
                     <div class="skill-tags">
-                        <span class="tag">Routage IP</span>
-                        <span class="tag">nftables / iptables</span>
-                        <span class="tag">NAT</span>
-                        <span class="tag">tc (limitation de débit)</span>
-                        <span class="tag">netplan</span>
-                        <span class="tag">iperf3</span>
-                        <span class="tag">Security groups / ACL</span>
-                        <span class="tag">Concepts de sécurité</span>
-                        <span class="tag">IoT</span>
+                        <span class="tag">Oracle (DBA)</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">MySQL / MariaDB</span>
+                        <span class="tag">SQLite</span>
+                        <span class="tag">Sauvegarde & restauration (PITR)</span>
+                        <span class="tag">RBAC / JWT</span>
+                        <span class="tag">CSP / HSTS</span>
+                        <span class="tag">HMAC / PBKDF2</span>
                     </div>
-                </div>
-                    <div class="skill-card fade-in">
-                    <h3>DevOps / Infra</h3>
-                    <p>Déploiement, hébergement et automatisation.</p>
-                    <div class="skill-tags">
-                        <span class="tag">Git/GitHub</span>
-                        <span class="tag">Render</span>
-                        <span class="tag">Vercel</span>
-                        <span class="tag">Cloudflare</span>
-                        <span class="tag">Nginx</span>
-                        <span class="tag">EAS Build</span>
-                        <span class="tag">Cron-jobs</span>
-                        <span class="tag">SSL/DNS</span>
-                        <span class="tag">systemd (services, timers)</span>
-                        <span class="tag">Vagrant / VirtualBox</span>
-                    </div>
-                </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
     <!-- Projets -->
     <section class="section" id="projets">
         <div class="container">
-            <div class="section-head fade-in"><span class="section-index">03</span><h2 class="section-title">Projets</h2><p class="section-lead">Des projets réels, avec ma part, les résultats mesurés et les captures qui le prouvent.</p></div>
-            <h3 class="group-title fade-in">Développement</h3>
-                <div class="projects-grid">
-                    <article class="project-card fade-in">
-                        <img src="assets/img/projects/douane-encheres-sn/01-interface-accueil.png" alt="Capture d'écran de la plateforme Douane Enchères SN" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
-                        <div class="project-body">
-                            <h3>Douane Enchères SN</h3>
-                    <p>Lead technique (projet de fin de licence) sur cette plateforme d'enchères en ligne de la Direction Générale des Douanes sénégalaise, conforme à l'Arrêté n°013712/MEFP/DGD/DRCI (2015). 6 rôles, enchères en temps réel via Socket.io, paiements CinetPay avec webhooks sécurisés par HMAC, vérification biométrique (face-api.js, Fingerprint.js). Monorepo réunissant le web et une application mobile React Native développée avec Expo (SDK 57, expo-router, socket.io-client).</p>
-                    <div class="project-meta">
-                        <span>Next.js 16</span>
-                        <span>TypeScript</span>
-                        <span>PostgreSQL/Prisma</span>
-                        <span>Socket.io</span>
-                        <span>CinetPay</span>
-                        <span>face-api.js</span>
-                        <span>React Native (Expo)</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://douane-encheres-sn.onrender.com" target="_blank" rel="noopener" class="project-link" aria-label="Voir le site de Douane Enchères SN">Voir le site ↗</a>
-                    </div>
+            <div class="section-head fade-in"><span class="section-index">03</span><h2 class="section-title">Projets</h2><p class="section-lead">Trois applications en production et deux projets d'infrastructure, avec ma part et les résultats mesurés. <a href="https://github.com/Dev-Alpha-Diallo" target="_blank" rel="noopener" class="project-link">Mon GitHub ↗</a></p></div>
+
+            <h3 class="group-title fade-in">En production</h3>
+            <div class="projects-grid">
+                <article class="project-card fade-in">
+                    <img src="assets/img/projects/douane-encheres-sn/01-interface-accueil.png" alt="Capture d'écran de la plateforme Douane Enchères SN" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
+                    <div class="project-body">
+                        <h3>Douane Enchères SN</h3>
+                        <p>Plateforme d'enchères en ligne de la Direction Générale des Douanes sénégalaise, dont j'ai été lead technique (projet de fin de licence). Enchères en temps réel, paiement CinetPay avec webhooks signés HMAC et vérification biométrique. Le site web et l'application mobile partagent un même monorepo.</p>
+                        <ul class="project-metrics">
+                            <li><strong>6</strong><span>rôles aux droits distincts</span></li>
+                            <li><strong>Temps réel</strong><span>enchères via Socket.io</span></li>
+                            <li><strong>Web + mobile</strong><span>Next.js et React Native</span></li>
+                        </ul>
+                        <div class="project-meta">
+                            <span>Next.js 16</span>
+                            <span>TypeScript</span>
+                            <span>PostgreSQL / Prisma</span>
+                            <span>Socket.io</span>
+                            <span>React Native (Expo)</span>
                         </div>
-                        <div class="project-gallery">
-                        <p class="project-gallery-label">Interface</p>
+                        <div class="project-links">
+                            <a href="https://douane-encheres-sn.onrender.com" target="_blank" rel="noopener" class="project-link" aria-label="Voir le site de Douane Enchères SN">Voir le site ↗</a>
+                            <!-- Lien du dépôt à ajouter ici si le code devient public -->
+                            <span class="project-code">Code privé · présentation technique sur demande</span>
+                        </div>
+                    </div>
+                    <div class="project-gallery">
                         <div class="gallery-thumbs">
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/01-interface-accueil.png" data-caption="Douane Enchères SN — Page d'accueil"><img src="assets/img/projects/douane-encheres-sn/01-interface-accueil.png" alt="Douane Enchères SN, page d'accueil" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/02-interface-inscription.png" data-caption="Douane Enchères SN — Inscription"><img src="assets/img/projects/douane-encheres-sn/02-interface-inscription.png" alt="Douane Enchères SN, page d'inscription" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/03-interface-connexion.png" data-caption="Douane Enchères SN — Connexion"><img src="assets/img/projects/douane-encheres-sn/03-interface-connexion.png" alt="Douane Enchères SN, page de connexion" loading="lazy" decoding="async"></button>
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/04-interface-dashboard-igf.png" data-caption="Douane Enchères SN — Tableau de bord Agent IGF"><img src="assets/img/projects/douane-encheres-sn/04-interface-dashboard-igf.png" alt="Douane Enchères SN, tableau de bord Agent IGF" loading="lazy" decoding="async"></button>
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/05-interface-gestion-vehicules.png" data-caption="Douane Enchères SN — Gestion des véhicules"><img src="assets/img/projects/douane-encheres-sn/05-interface-gestion-vehicules.png" alt="Douane Enchères SN, gestion des véhicules" loading="lazy" decoding="async"></button>
-                        </div>
-                        <p class="project-gallery-label">Modélisation</p>
-                        <div class="gallery-thumbs">
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/06-modelisation-cas-utilisation-encherisseur.png" data-caption="Douane Enchères SN — Cas d'utilisation Enchérisseur"><img src="assets/img/projects/douane-encheres-sn/06-modelisation-cas-utilisation-encherisseur.png" alt="Diagramme de cas d'utilisation, Enchérisseur" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/07-modelisation-cas-utilisation-admin.png" data-caption="Douane Enchères SN — Cas d'utilisation Agent Douane Admin"><img src="assets/img/projects/douane-encheres-sn/07-modelisation-cas-utilisation-admin.png" alt="Diagramme de cas d'utilisation, Agent Douane Admin" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/08-modelisation-cas-utilisation-igf.png" data-caption="Douane Enchères SN — Cas d'utilisation Agent IGF"><img src="assets/img/projects/douane-encheres-sn/08-modelisation-cas-utilisation-igf.png" alt="Diagramme de cas d'utilisation, Agent IGF" loading="lazy" decoding="async"></button>
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/09-modelisation-diagramme-classes.png" data-caption="Douane Enchères SN — Diagramme de classes"><img src="assets/img/projects/douane-encheres-sn/09-modelisation-diagramme-classes.png" alt="Diagramme de classes complet" loading="lazy" decoding="async"></button>
                         </div>
+                        <details class="gallery-more">
+                            <summary>Voir toutes les captures (9)</summary>
+                            <div class="gallery-thumbs">
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/01-interface-accueil.png" data-caption="Douane Enchères SN — Page d'accueil"><img src="assets/img/projects/douane-encheres-sn/01-interface-accueil.png" alt="Douane Enchères SN, page d'accueil" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/02-interface-inscription.png" data-caption="Douane Enchères SN — Inscription"><img src="assets/img/projects/douane-encheres-sn/02-interface-inscription.png" alt="Douane Enchères SN, page d'inscription" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/03-interface-connexion.png" data-caption="Douane Enchères SN — Connexion"><img src="assets/img/projects/douane-encheres-sn/03-interface-connexion.png" alt="Douane Enchères SN, page de connexion" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/06-modelisation-cas-utilisation-encherisseur.png" data-caption="Douane Enchères SN — Cas d'utilisation Enchérisseur"><img src="assets/img/projects/douane-encheres-sn/06-modelisation-cas-utilisation-encherisseur.png" alt="Diagramme de cas d'utilisation, Enchérisseur" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/07-modelisation-cas-utilisation-admin.png" data-caption="Douane Enchères SN — Cas d'utilisation Agent Douane Admin"><img src="assets/img/projects/douane-encheres-sn/07-modelisation-cas-utilisation-admin.png" alt="Diagramme de cas d'utilisation, Agent Douane Admin" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/08-modelisation-cas-utilisation-igf.png" data-caption="Douane Enchères SN — Cas d'utilisation Agent IGF"><img src="assets/img/projects/douane-encheres-sn/08-modelisation-cas-utilisation-igf.png" alt="Diagramme de cas d'utilisation, Agent IGF" loading="lazy" decoding="async"></button>
+                            </div>
+                        </details>
                     </div>
-                    </article>
-                    <article class="project-card fade-in">
-                        <img src="assets/img/projects/samaamicale/03-interface-dashboard-tresorier.png" alt="Capture d'écran de la plateforme SamaAmicale" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
-                        <div class="project-body">
-                            <h3>SamaAmicale</h3>
-                    <p>Cofondateur et CTO de ce SaaS multi-tenant en production, destiné aux amicales étudiantes : gestion des cotisations, votes démocratiques, auto-inscription par QR code, et sécurité applicative durcie (protection IDOR, en-têtes CSP/HSTS).</p>
-                    <div class="project-meta">
-                        <span>Laravel 11</span>
-                        <span>PostgreSQL (Supabase)</span>
-                        <span>Cloudflare</span>
-                        <span>Tailwind CSS</span>
-                        <span>Alpine.js</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://samaamicale.com" target="_blank" rel="noopener" class="project-link" aria-label="Voir le site de SamaAmicale">Voir le site ↗</a>
-                    </div>
+                </article>
+                <article class="project-card fade-in">
+                    <img src="assets/img/projects/samaamicale/03-interface-dashboard-tresorier.png" alt="Capture d'écran de la plateforme SamaAmicale" data-caption="SamaAmicale — Tableau de bord trésorier" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
+                    <div class="project-body">
+                        <h3>SamaAmicale</h3>
+                        <p>SaaS multi-tenant pour les amicales étudiantes, que j'ai cofondé et dont je suis CTO. Il gère les cotisations, les votes en ligne et l'inscription des membres par QR code. La sécurité applicative est durcie : protection IDOR, en-têtes CSP et HSTS.</p>
+                        <ul class="project-metrics">
+                            <li><strong>2024</strong><span>en production depuis</span></li>
+                            <li><strong>Multi-tenant</strong><span>chaque amicale isolée</span></li>
+                            <li><strong>QR code</strong><span>auto-inscription des membres</span></li>
+                        </ul>
+                        <div class="project-meta">
+                            <span>Laravel 11</span>
+                            <span>PostgreSQL (Supabase)</span>
+                            <span>Cloudflare</span>
+                            <span>Tailwind CSS</span>
                         </div>
-                        <div class="project-gallery">
-                        <p class="project-gallery-label">Interface</p>
+                        <div class="project-links">
+                            <a href="https://samaamicale.com" target="_blank" rel="noopener" class="project-link" aria-label="Voir le site de SamaAmicale">Voir le site ↗</a>
+                            <span class="project-code">Code privé · présentation technique sur demande</span>
+                        </div>
+                    </div>
+                    <div class="project-gallery">
                         <div class="gallery-thumbs">
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/samaamicale/01-interface-accueil.png" data-caption="SamaAmicale — Page d'accueil"><img src="assets/img/projects/samaamicale/01-interface-accueil.png" alt="SamaAmicale, page d'accueil" loading="lazy" decoding="async"></button>
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/samaamicale/02-interface-connexion.png" data-caption="SamaAmicale — Connexion"><img src="assets/img/projects/samaamicale/02-interface-connexion.png" alt="SamaAmicale, page de connexion" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/samaamicale/03-interface-dashboard-tresorier.png" data-caption="SamaAmicale — Tableau de bord trésorier"><img src="assets/img/projects/samaamicale/03-interface-dashboard-tresorier.png" alt="SamaAmicale, tableau de bord trésorier" loading="lazy" decoding="async"></button>
                         </div>
                     </div>
-                    </article>
-                    <article class="project-card fade-in">
-                        <img src="assets/img/projects/sy-veto/01-accueil.png" alt="Écran d'accueil du logiciel Sy Veto" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
-                        <div class="project-body">
-                            <h3>Sy Veto</h3>
-                    <p>Logiciel de caisse et de gestion en production dans une pharmacie vétérinaire en Guinée, qui l'utilise au quotidien pour ses ventes : application Windows 100 % hors ligne, sans compte ni abonnement. Facturation rapide au clavier, tickets imprimés et PDF, clients avec reste à payer, stock avec alertes, réception de marchandise et sauvegarde automatique.</p>
-                    <ul class="project-results">
-                        <li>Analyse calculée sur le poste, sans Internet : prévision des ventes sur 7 jours avec fourchette, quantités conseillées à l'achat, clients à relancer</li>
-                        <li>Code du propriétaire haché en PBKDF2-SHA256, accès bloqué après 5 essais faux</li>
-                        <li>Journal des actions scellé par une chaîne d'empreintes HMAC-SHA256 ; factures et paiements impossibles à modifier ou à effacer</li>
-                        <li>Plus de 370 tests automatisés et un installateur Windows</li>
-                    </ul>
-                    <div class="project-meta">
-                        <span>Flutter</span>
-                        <span>Dart</span>
-                        <span>Riverpod</span>
-                        <span>Drift (SQLite)</span>
-                        <span>PDF / impression</span>
-                        <span>Windows</span>
-                    </div>
+                </article>
+                <article class="project-card fade-in">
+                    <img src="assets/img/projects/sy-veto/01-accueil.png" alt="Écran d'accueil du logiciel Sy Veto" data-caption="Sy Veto — Accueil et tableau de bord" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
+                    <div class="project-body">
+                        <h3>Sy Veto</h3>
+                        <p>Logiciel de caisse et de gestion utilisé au quotidien par une pharmacie vétérinaire en Guinée. Application Windows 100 % hors ligne : facturation au clavier, stock, clients et sauvegarde automatique. La prévision des ventes sur 7 jours est calculée sur le poste, sans Internet.</p>
+                        <ul class="project-metrics">
+                            <li><strong>370+</strong><span>tests automatisés</span></li>
+                            <li><strong>100 %</strong><span>hors ligne, sans abonnement</span></li>
+                            <li><strong>HMAC-SHA256</strong><span>journal des actions scellé</span></li>
+                        </ul>
+                        <div class="project-meta">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>Riverpod</span>
+                            <span>Drift (SQLite)</span>
+                            <span>Windows</span>
                         </div>
-                        <div class="project-gallery">
-                        <p class="project-gallery-label">Interface</p>
+                        <div class="project-links">
+                            <span class="project-code">Code privé · démonstration sur demande</span>
+                        </div>
+                    </div>
+                    <div class="project-gallery">
                         <div class="gallery-thumbs">
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sy-veto/01-accueil.png" data-caption="Sy Veto — Accueil et tableau de bord"><img src="assets/img/projects/sy-veto/01-accueil.png" alt="Sy Veto, accueil et tableau de bord" loading="lazy" decoding="async"></button>
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/sy-veto/02-nouvelle-facture.png" data-caption="Sy Veto — Nouvelle facture"><img src="assets/img/projects/sy-veto/02-nouvelle-facture.png" alt="Sy Veto, nouvelle facture" loading="lazy" decoding="async"></button>
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/sy-veto/03-analyse-previsions.png" data-caption="Sy Veto — Analyse et prévisions"><img src="assets/img/projects/sy-veto/03-analyse-previsions.png" alt="Sy Veto, analyse et prévisions" loading="lazy" decoding="async"></button>
                         </div>
                     </div>
-                    </article>
-                    <article class="project-card fade-in">
-                        <img src="assets/img/projects/buntu-ligeey/01-interface-dashboard-admin.png" alt="Capture d'écran de l'application Buntu Ligeey" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
-                        <div class="project-body">
-                            <h3>Buntu Ligeey</h3>
-                    <p>Application de bureau développée en Java pour la gestion et le suivi d'activités professionnelles.</p>
-                    <div class="project-meta">
-                        <span>Java</span>
-                        <span>JavaFX</span>
-                    </div>
-                        </div>
-                        <div class="project-gallery">
-                        <p class="project-gallery-label">Interface</p>
-                        <div class="gallery-thumbs">
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/buntu-ligeey/01-interface-dashboard-admin.png" data-caption="Buntu Ligeey — Tableau de bord administrateur"><img src="assets/img/projects/buntu-ligeey/01-interface-dashboard-admin.png" alt="Buntu Ligeey, tableau de bord administrateur" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/buntu-ligeey/02-interface-dashboard-talent.png" data-caption="Buntu Ligeey — Tableau de bord talent"><img src="assets/img/projects/buntu-ligeey/02-interface-dashboard-talent.png" alt="Buntu Ligeey, tableau de bord talent" loading="lazy" decoding="async"></button>
-                        </div>
-                    </div>
-                    </article>
-                </div>
-                <h3 class="group-title fade-in">Administration systèmes, réseaux & cloud</h3>
-                <div class="projects-grid">
-                    <article class="project-card fade-in">
-                        <img src="assets/img/projects/cloud-aws-scolarite/02-architecture-haute-disponibilite.png" alt="Architecture haute disponibilité de l'application Scolarité sur AWS" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
-                        <div class="project-body">
-                            <h3>Migration AWS de Scolarité</h3>
-                    <p>Projet du module Virtualisation et Cloud (Master 1 SI, équipe de 5) : migration par étapes d'une application Node.js/MySQL vers AWS (eu-north-1), de l'EC2 unique (Rehost) aux services gérés RDS, S3 et Secrets Manager (Replatform), jusqu'à la haute disponibilité sur 2 zones, avec un site local hybride relié sans clé d'accès (IAM Roles Anywhere).</p>
-                    <p><strong>Ma part (membre 5)</strong> : image dorée (AMI), modèle de lancement, groupe Auto Scaling de 2 à 4 VM et Application Load Balancer ; supervision CloudWatch (tableau de bord, 3 alarmes, e-mails SNS) ; tests de résilience et de charge ; estimation et suivi des coûts (FinOps) ; procédure de suppression complète.</p>
-                    <ul class="project-results">
-                        <li>Arrêt d'une VM : coupure maximale de 7,2 s, VM remplacée automatiquement en 2 min</li>
-                        <li>Perte d'une zone : bascule en 2 min, 98,89 % de disponibilité pendant le test</li>
-                        <li>Charge CPU : passage de 2 à 3 VM en 4 min, puis retour à 2</li>
-                        <li>Coût réel : 3,38 $ de crédits consommés sur 160 $, tout étant arrêté entre les séances</li>
-                    </ul>
-                    <div class="project-meta">
-                        <span>EC2 / AMI</span>
-                        <span>Auto Scaling + ALB</span>
-                        <span>VPC 3 niveaux</span>
-                        <span>RDS MySQL</span>
-                        <span>S3 / Glacier</span>
-                        <span>IAM / MFA</span>
-                        <span>CloudWatch / SNS</span>
-                        <span>FinOps</span>
-                    </div>
-                        </div>
-                        <div class="project-gallery">
-                        <p class="project-gallery-label">Architecture</p>
-                        <div class="gallery-thumbs">
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/01-etapes-migration.png" data-caption="Migration AWS de Scolarité — Étapes de la migration"><img src="assets/img/projects/cloud-aws-scolarite/01-etapes-migration.png" alt="Migration AWS de Scolarité, étapes de la migration" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/02-architecture-haute-disponibilite.png" data-caption="Migration AWS de Scolarité — Architecture haute disponibilité (phase 3)"><img src="assets/img/projects/cloud-aws-scolarite/02-architecture-haute-disponibilite.png" alt="Migration AWS de Scolarité, architecture haute disponibilité (phase 3)" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/03-architecture-hybride.png" data-caption="Migration AWS de Scolarité — Architecture hybride site local / AWS"><img src="assets/img/projects/cloud-aws-scolarite/03-architecture-hybride.png" alt="Migration AWS de Scolarité, architecture hybride site local / AWS" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/04-schema-reseau-vpc.png" data-caption="Migration AWS de Scolarité — Réseau VPC : 3 niveaux sur 2 zones"><img src="assets/img/projects/cloud-aws-scolarite/04-schema-reseau-vpc.png" alt="Migration AWS de Scolarité, réseau VPC : 3 niveaux sur 2 zones" loading="lazy" decoding="async"></button>
-                        </div>
-                        <p class="project-gallery-label">Preuves de réalisation</p>
-                        <div class="gallery-thumbs">
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/05-acl-reseau-isole.png" data-caption="Migration AWS de Scolarité — ACL réseau des sous-réseaux isolés"><img src="assets/img/projects/cloud-aws-scolarite/05-acl-reseau-isole.png" alt="Migration AWS de Scolarité, aCL réseau des sous-réseaux isolés" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/06-image-doree-ami.png" data-caption="Migration AWS de Scolarité — Image dorée scolarite-ami-v1 disponible"><img src="assets/img/projects/cloud-aws-scolarite/06-image-doree-ami.png" alt="Migration AWS de Scolarité, image dorée scolarite-ami-v1 disponible" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/07-asg-2-vm-saines.png" data-caption="Migration AWS de Scolarité — Groupe Auto Scaling : 2 VM saines"><img src="assets/img/projects/cloud-aws-scolarite/07-asg-2-vm-saines.png" alt="Migration AWS de Scolarité, groupe Auto Scaling : 2 VM saines" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/08-test-arret-vm.png" data-caption="Migration AWS de Scolarité — Test d'arrêt d'une VM : 502 puis service rétabli"><img src="assets/img/projects/cloud-aws-scolarite/08-test-arret-vm.png" alt="Migration AWS de Scolarité, test d'arrêt d'une VM : 502 puis service rétabli" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/09-test-perte-zone.png" data-caption="Migration AWS de Scolarité — Test de perte d'une zone : 98,89 % de disponibilité"><img src="assets/img/projects/cloud-aws-scolarite/09-test-perte-zone.png" alt="Migration AWS de Scolarité, test de perte d'une zone : 98,89 % de disponibilité" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/10-alarmes-cloudwatch.png" data-caption="Migration AWS de Scolarité — Alarmes CloudWatch : AlarmHigh ajoute une VM"><img src="assets/img/projects/cloud-aws-scolarite/10-alarmes-cloudwatch.png" alt="Migration AWS de Scolarité, alarmes CloudWatch : AlarmHigh ajoute une VM" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/11-tableau-de-bord-cloudwatch.png" data-caption="Migration AWS de Scolarité — Tableau de bord : 2 → 3 → 2 VM"><img src="assets/img/projects/cloud-aws-scolarite/11-tableau-de-bord-cloudwatch.png" alt="Migration AWS de Scolarité, tableau de bord : 2 → 3 → 2 VM" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/12-activite-asg-elasticite.png" data-caption="Migration AWS de Scolarité — Activité de l'ASG pendant le test de charge"><img src="assets/img/projects/cloud-aws-scolarite/12-activite-asg-elasticite.png" alt="Migration AWS de Scolarité, activité de l'ASG pendant le test de charge" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/13-repartition-charge.png" data-caption="Migration AWS de Scolarité — Répartition des requêtes entre les 2 VM"><img src="assets/img/projects/cloud-aws-scolarite/13-repartition-charge.png" alt="Migration AWS de Scolarité, répartition des requêtes entre les 2 VM" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/14-credits-consommes.png" data-caption="Migration AWS de Scolarité — Coût réel : 3,38 $ consommés sur 160 $"><img src="assets/img/projects/cloud-aws-scolarite/14-credits-consommes.png" alt="Migration AWS de Scolarité, coût réel : 3,38 $ consommés sur 160 $" loading="lazy" decoding="async"></button>
-                        </div>
-                    </div>
-                    </article>
-                    <article class="project-card fade-in">
-                        <img src="assets/img/projects/sauvegarde-linux/01-architecture-deux-sites.png" alt="Architecture de sauvegarde sur deux sites" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
-                        <div class="project-body">
-                            <h3>Stratégie de sauvegarde complète</h3>
-                    <p>Projet d'administration avancée des systèmes Linux (Master 1 SI, en binôme) : stratégie de sauvegarde conforme à la règle 3-2-1-1-0 pour une entreprise fictive, sur 5 VM Ubuntu Server réparties sur deux sites reliés par un routeur limité à 20 Mbit/s. Objectifs de perte (RPO) et de reprise (RTO) fixés à partir des besoins métier, puis prouvés par des tests chronométrés.</p>
-                    <p><strong>Ma part</strong> : infrastructure, base MariaDB (journaux binaires, sauvegardes complètes et incrémentales, restauration à la seconde), BorgBackup en ajout seul depuis un instantané LVM, tests de restauration et de rançongiciel, routage, limitation de débit et filtrage nftables.</p>
-                    <ul class="project-results">
-                        <li>Suppression accidentelle : base restaurée à la seconde précédant l'erreur, en 89 s</li>
-                        <li>Arrêt brutal du serveur : 4 min 02 s de données perdues (objectif : moins de 5 min)</li>
-                        <li>Rançongiciel root sur le serveur : aucune sauvegarde détruite, 364 fichiers restaurés en 14 s</li>
-                        <li>Perte de la salle : production reconstruite depuis le site distant en 10 min 55 s</li>
-                    </ul>
-                    <div class="project-meta">
-                        <span>Ubuntu Server 24.04</span>
-                        <span>BorgBackup</span>
-                        <span>MariaDB / mariadb-backup</span>
-                        <span>LVM</span>
-                        <span>S3 WORM (Silo)</span>
-                        <span>systemd timers</span>
-                        <span>nftables / tc</span>
-                        <span>Bash</span>
-                    </div>
-                        </div>
-                        <div class="project-gallery">
-                        <p class="project-gallery-label">Architecture</p>
-                        <div class="gallery-thumbs">
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/01-architecture-deux-sites.png" data-caption="Stratégie de sauvegarde complète — Architecture des deux sites"><img src="assets/img/projects/sauvegarde-linux/01-architecture-deux-sites.png" alt="Stratégie de sauvegarde complète, architecture des deux sites" loading="lazy" decoding="async"></button>
-                        </div>
-                        <p class="project-gallery-label">Sauvegarde et restauration</p>
-                        <div class="gallery-thumbs">
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/02-sauvegarde-mariadb-complete-incrementale.png" data-caption="Stratégie de sauvegarde complète — Sauvegardes MariaDB complète et incrémentale"><img src="assets/img/projects/sauvegarde-linux/02-sauvegarde-mariadb-complete-incrementale.png" alt="Stratégie de sauvegarde complète, sauvegardes MariaDB complète et incrémentale" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/03-restauration-pitr.png" data-caption="Stratégie de sauvegarde complète — Restauration à la seconde près en 89 s"><img src="assets/img/projects/sauvegarde-linux/03-restauration-pitr.png" alt="Stratégie de sauvegarde complète, restauration à la seconde près en 89 s" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/04-archive-borg.png" data-caption="Stratégie de sauvegarde complète — Première archive Borg depuis un instantané LVM"><img src="assets/img/projects/sauvegarde-linux/04-archive-borg.png" alt="Stratégie de sauvegarde complète, première archive Borg depuis un instantané LVM" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/05-echec-borg-nettoyage.png" data-caption="Stratégie de sauvegarde complète — Échec provoqué : l'instantané est quand même supprimé"><img src="assets/img/projects/sauvegarde-linux/05-echec-borg-nettoyage.png" alt="Stratégie de sauvegarde complète, échec provoqué : l'instantané est quand même supprimé" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/06-silo-compliance-30-jours.png" data-caption="Stratégie de sauvegarde complète — Stockage objet hors site verrouillé 30 jours"><img src="assets/img/projects/sauvegarde-linux/06-silo-compliance-30-jours.png" alt="Stratégie de sauvegarde complète, stockage objet hors site verrouillé 30 jours" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/07-binlogs-verrouilles-hors-site.png" data-caption="Stratégie de sauvegarde complète — Journaux binaires verrouillés sur le site distant"><img src="assets/img/projects/sauvegarde-linux/07-binlogs-verrouilles-hors-site.png" alt="Stratégie de sauvegarde complète, journaux binaires verrouillés sur le site distant" loading="lazy" decoding="async"></button>
-                        </div>
-                        <p class="project-gallery-label">Tests et sécurité</p>
-                        <div class="gallery-thumbs">
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/08-rrsync-suppression-refusee.png" data-caption="Stratégie de sauvegarde complète — Effacement des journaux refusé par rrsync"><img src="assets/img/projects/sauvegarde-linux/08-rrsync-suppression-refusee.png" alt="Stratégie de sauvegarde complète, effacement des journaux refusé par rrsync" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/09-test-rancongiciel.png" data-caption="Stratégie de sauvegarde complète — Test de rançongiciel : chiffrement puis tentatives de destruction"><img src="assets/img/projects/sauvegarde-linux/09-test-rancongiciel.png" alt="Stratégie de sauvegarde complète, test de rançongiciel : chiffrement puis tentatives de destruction" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/10-annulation-attaque-borg.png" data-caption="Stratégie de sauvegarde complète — Annulation des suppressions de l'attaquant"><img src="assets/img/projects/sauvegarde-linux/10-annulation-attaque-borg.png" alt="Stratégie de sauvegarde complète, annulation des suppressions de l'attaquant" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/11-restauration-fichiers.png" data-caption="Stratégie de sauvegarde complète — 364 fichiers restaurés en 14 s"><img src="assets/img/projects/sauvegarde-linux/11-restauration-fichiers.png" alt="Stratégie de sauvegarde complète, 364 fichiers restaurés en 14 s" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/12-test-arret-brutal.png" data-caption="Stratégie de sauvegarde complète — Arrêt brutal : 4 min 02 s de perte"><img src="assets/img/projects/sauvegarde-linux/12-test-arret-brutal.png" alt="Stratégie de sauvegarde complète, arrêt brutal : 4 min 02 s de perte" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/13-restauration-site-distant.png" data-caption="Stratégie de sauvegarde complète — Reconstruction depuis le site distant en 655 s"><img src="assets/img/projects/sauvegarde-linux/13-restauration-site-distant.png" alt="Stratégie de sauvegarde complète, reconstruction depuis le site distant en 655 s" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/14-pare-feu-nftables.png" data-caption="Stratégie de sauvegarde complète — Règles du pare-feu nftables"><img src="assets/img/projects/sauvegarde-linux/14-pare-feu-nftables.png" alt="Stratégie de sauvegarde complète, règles du pare-feu nftables" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/15-iperf3-20-mbits.png" data-caption="Stratégie de sauvegarde complète — iperf3 : 1,36 Gbit/s sans limite, 19,1 Mbit/s avec"><img src="assets/img/projects/sauvegarde-linux/15-iperf3-20-mbits.png" alt="Stratégie de sauvegarde complète, iperf3 : 1,36 Gbit/s sans limite, 19,1 Mbit/s avec" loading="lazy" decoding="async"></button>
-                        </div>
-                    </div>
-                    </article>
-                    <article class="project-card fade-in">
-                        <img src="assets/img/projects/stockage-raid-lvm/01-panne-raid-reconstruction.png" alt="Panne simulée d'un disque du RAID 1 et reconstruction sur le disque de secours" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
-                        <div class="project-body">
-                            <h3>Stockage Linux : RAID, LVM et quotas</h3>
-                        <p>Travaux pratiques du module Administration systèmes et réseaux (Master 1 SI, équipe de 3) sur Debian 12 : toute la chaîne du stockage d'un serveur, du partitionnement GPT jusqu'au durcissement, avec une panne de disque simulée et des pannes provoquées puis diagnostiquées.</p>
-                        <ul class="project-results">
-                            <li>RAID 1 avec disque de secours : panne simulée, reconstruction automatique en une trentaine de secondes</li>
-                            <li>LVM au-dessus du RAID : volume XFS agrandi à chaud de 1 à 2 Gio, sans démontage</li>
-                            <li>Fichier supprimé restauré depuis un snapshot LVM</li>
-                            <li>Quotas par utilisateur : écriture bloquée à la limite dure de 60 Mio</li>
-                            <li>fstab vérifié avec findmnt --verify : 0 erreur ; swap et swappiness réglés</li>
+                </article>
+            </div>
+
+            <h3 class="group-title fade-in">Architecture & infrastructure</h3>
+            <div class="projects-grid">
+                <article class="project-card fade-in">
+                    <img src="assets/img/projects/cloud-aws-scolarite/02-architecture-haute-disponibilite.png" alt="Architecture haute disponibilité de l'application Scolarité sur AWS" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
+                    <div class="project-body">
+                        <h3>Migration AWS de Scolarité</h3>
+                        <p>Projet de Master 1 SI en équipe de 5 : migration par étapes d'une application Node.js/MySQL vers AWS, d'une seule VM jusqu'à la haute disponibilité sur 2 zones. <strong>Ma part</strong> : image dorée, Auto Scaling de 2 à 4 VM derrière un Application Load Balancer, supervision CloudWatch, tests de résilience et suivi des coûts.</p>
+                        <ul class="project-metrics">
+                            <li><strong>7,2 s</strong><span>coupure max. à l'arrêt d'une VM</span></li>
+                            <li><strong>98,89 %</strong><span>disponibilité pendant la perte d'une zone</span></li>
+                            <li><strong>3,38 $</strong><span>consommés sur 160 $ de crédits</span></li>
                         </ul>
                         <div class="project-meta">
-                            <span>Debian 12</span>
-                            <span>mdadm (RAID 1)</span>
-                            <span>LVM</span>
-                            <span>ext4 / XFS</span>
-                            <span>GPT / fstab</span>
-                            <span>Quotas</span>
-                            <span>tmpfs / swap</span>
+                            <span>EC2 / Auto Scaling</span>
+                            <span>ALB</span>
+                            <span>RDS MySQL</span>
+                            <span>S3</span>
+                            <span>IAM</span>
+                            <span>CloudWatch</span>
                         </div>
+                        <div class="project-links">
+                            <span class="project-code">Dossier technique sur demande</span>
                         </div>
-                        <div class="project-gallery">
-                            <p class="project-gallery-label">Preuves de réalisation</p>
+                    </div>
+                    <div class="project-gallery">
+                        <div class="gallery-thumbs">
+                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/03-architecture-hybride.png" data-caption="Migration AWS de Scolarité — Architecture hybride site local / AWS"><img src="assets/img/projects/cloud-aws-scolarite/03-architecture-hybride.png" alt="Migration AWS de Scolarité, architecture hybride site local / AWS" loading="lazy" decoding="async"></button>
+                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/08-test-arret-vm.png" data-caption="Migration AWS de Scolarité — Test d'arrêt d'une VM : 502 puis service rétabli"><img src="assets/img/projects/cloud-aws-scolarite/08-test-arret-vm.png" alt="Migration AWS de Scolarité, test d'arrêt d'une VM : 502 puis service rétabli" loading="lazy" decoding="async"></button>
+                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/09-test-perte-zone.png" data-caption="Migration AWS de Scolarité — Test de perte d'une zone : 98,89 % de disponibilité"><img src="assets/img/projects/cloud-aws-scolarite/09-test-perte-zone.png" alt="Migration AWS de Scolarité, test de perte d'une zone : 98,89 % de disponibilité" loading="lazy" decoding="async"></button>
+                        </div>
+                        <details class="gallery-more">
+                            <summary>Voir toutes les captures (14)</summary>
                             <div class="gallery-thumbs">
-                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/01-panne-raid-reconstruction.png" data-caption="Stockage Linux — Panne simulée d'un disque et reconstruction automatique sur le disque de secours"><img src="assets/img/projects/stockage-raid-lvm/01-panne-raid-reconstruction.png" alt="Stockage Linux, panne simulée d'un disque et reconstruction automatique sur le disque de secours" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/01-etapes-migration.png" data-caption="Migration AWS de Scolarité — Étapes de la migration"><img src="assets/img/projects/cloud-aws-scolarite/01-etapes-migration.png" alt="Migration AWS de Scolarité, étapes de la migration" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/02-architecture-haute-disponibilite.png" data-caption="Migration AWS de Scolarité — Architecture haute disponibilité (phase 3)"><img src="assets/img/projects/cloud-aws-scolarite/02-architecture-haute-disponibilite.png" alt="Migration AWS de Scolarité, architecture haute disponibilité (phase 3)" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/04-schema-reseau-vpc.png" data-caption="Migration AWS de Scolarité — Réseau VPC : 3 niveaux sur 2 zones"><img src="assets/img/projects/cloud-aws-scolarite/04-schema-reseau-vpc.png" alt="Migration AWS de Scolarité, réseau VPC : 3 niveaux sur 2 zones" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/05-acl-reseau-isole.png" data-caption="Migration AWS de Scolarité — ACL réseau des sous-réseaux isolés"><img src="assets/img/projects/cloud-aws-scolarite/05-acl-reseau-isole.png" alt="Migration AWS de Scolarité, aCL réseau des sous-réseaux isolés" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/06-image-doree-ami.png" data-caption="Migration AWS de Scolarité — Image dorée scolarite-ami-v1 disponible"><img src="assets/img/projects/cloud-aws-scolarite/06-image-doree-ami.png" alt="Migration AWS de Scolarité, image dorée scolarite-ami-v1 disponible" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/07-asg-2-vm-saines.png" data-caption="Migration AWS de Scolarité — Groupe Auto Scaling : 2 VM saines"><img src="assets/img/projects/cloud-aws-scolarite/07-asg-2-vm-saines.png" alt="Migration AWS de Scolarité, groupe Auto Scaling : 2 VM saines" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/10-alarmes-cloudwatch.png" data-caption="Migration AWS de Scolarité — Alarmes CloudWatch : AlarmHigh ajoute une VM"><img src="assets/img/projects/cloud-aws-scolarite/10-alarmes-cloudwatch.png" alt="Migration AWS de Scolarité, alarmes CloudWatch : AlarmHigh ajoute une VM" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/11-tableau-de-bord-cloudwatch.png" data-caption="Migration AWS de Scolarité — Tableau de bord : 2 → 3 → 2 VM"><img src="assets/img/projects/cloud-aws-scolarite/11-tableau-de-bord-cloudwatch.png" alt="Migration AWS de Scolarité, tableau de bord : 2 → 3 → 2 VM" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/12-activite-asg-elasticite.png" data-caption="Migration AWS de Scolarité — Activité de l'ASG pendant le test de charge"><img src="assets/img/projects/cloud-aws-scolarite/12-activite-asg-elasticite.png" alt="Migration AWS de Scolarité, activité de l'ASG pendant le test de charge" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/13-repartition-charge.png" data-caption="Migration AWS de Scolarité — Répartition des requêtes entre les 2 VM"><img src="assets/img/projects/cloud-aws-scolarite/13-repartition-charge.png" alt="Migration AWS de Scolarité, répartition des requêtes entre les 2 VM" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/14-credits-consommes.png" data-caption="Migration AWS de Scolarité — Coût réel : 3,38 $ consommés sur 160 $"><img src="assets/img/projects/cloud-aws-scolarite/14-credits-consommes.png" alt="Migration AWS de Scolarité, coût réel : 3,38 $ consommés sur 160 $" loading="lazy" decoding="async"></button>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+                <article class="project-card fade-in">
+                    <img src="assets/img/projects/sauvegarde-linux/01-architecture-deux-sites.png" alt="Architecture de sauvegarde sur deux sites" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
+                    <div class="project-body">
+                        <h3>Stratégie de sauvegarde complète</h3>
+                        <p>Projet de Master 1 SI en binôme : stratégie de sauvegarde 3-2-1-1-0 sur 5 VM Ubuntu Server réparties sur deux sites, avec des objectifs de perte et de reprise (RPO/RTO) prouvés par des tests chronométrés. <strong>Ma part</strong> : MariaDB et restauration à la seconde, BorgBackup en ajout seul, tests de rançongiciel et pare-feu nftables.</p>
+                        <ul class="project-metrics">
+                            <li><strong>89 s</strong><span>pour restaurer une base à la seconde près</span></li>
+                            <li><strong>0</strong><span>sauvegarde détruite par un rançongiciel root</span></li>
+                            <li><strong>10 min 55 s</strong><span>pour repartir depuis le site distant</span></li>
+                        </ul>
+                        <div class="project-meta">
+                            <span>Ubuntu Server</span>
+                            <span>MariaDB</span>
+                            <span>BorgBackup</span>
+                            <span>LVM</span>
+                            <span>S3 WORM</span>
+                            <span>nftables</span>
+                        </div>
+                        <div class="project-links">
+                            <span class="project-code">Scripts et dossier technique sur demande</span>
+                        </div>
+                    </div>
+                    <div class="project-gallery">
+                        <div class="gallery-thumbs">
+                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/03-restauration-pitr.png" data-caption="Stratégie de sauvegarde complète — Restauration à la seconde près en 89 s"><img src="assets/img/projects/sauvegarde-linux/03-restauration-pitr.png" alt="Stratégie de sauvegarde complète, restauration à la seconde près en 89 s" loading="lazy" decoding="async"></button>
+                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/09-test-rancongiciel.png" data-caption="Stratégie de sauvegarde complète — Test de rançongiciel : chiffrement puis tentatives de destruction"><img src="assets/img/projects/sauvegarde-linux/09-test-rancongiciel.png" alt="Stratégie de sauvegarde complète, test de rançongiciel : chiffrement puis tentatives de destruction" loading="lazy" decoding="async"></button>
+                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/11-restauration-fichiers.png" data-caption="Stratégie de sauvegarde complète — 364 fichiers restaurés en 14 s"><img src="assets/img/projects/sauvegarde-linux/11-restauration-fichiers.png" alt="Stratégie de sauvegarde complète, 364 fichiers restaurés en 14 s" loading="lazy" decoding="async"></button>
+                        </div>
+                        <details class="gallery-more">
+                            <summary>Voir toutes les captures (15)</summary>
+                            <div class="gallery-thumbs">
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/01-architecture-deux-sites.png" data-caption="Stratégie de sauvegarde complète — Architecture des deux sites"><img src="assets/img/projects/sauvegarde-linux/01-architecture-deux-sites.png" alt="Stratégie de sauvegarde complète, architecture des deux sites" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/02-sauvegarde-mariadb-complete-incrementale.png" data-caption="Stratégie de sauvegarde complète — Sauvegardes MariaDB complète et incrémentale"><img src="assets/img/projects/sauvegarde-linux/02-sauvegarde-mariadb-complete-incrementale.png" alt="Stratégie de sauvegarde complète, sauvegardes MariaDB complète et incrémentale" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/04-archive-borg.png" data-caption="Stratégie de sauvegarde complète — Première archive Borg depuis un instantané LVM"><img src="assets/img/projects/sauvegarde-linux/04-archive-borg.png" alt="Stratégie de sauvegarde complète, première archive Borg depuis un instantané LVM" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/05-echec-borg-nettoyage.png" data-caption="Stratégie de sauvegarde complète — Échec provoqué : l'instantané est quand même supprimé"><img src="assets/img/projects/sauvegarde-linux/05-echec-borg-nettoyage.png" alt="Stratégie de sauvegarde complète, échec provoqué : l'instantané est quand même supprimé" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/06-silo-compliance-30-jours.png" data-caption="Stratégie de sauvegarde complète — Stockage objet hors site verrouillé 30 jours"><img src="assets/img/projects/sauvegarde-linux/06-silo-compliance-30-jours.png" alt="Stratégie de sauvegarde complète, stockage objet hors site verrouillé 30 jours" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/07-binlogs-verrouilles-hors-site.png" data-caption="Stratégie de sauvegarde complète — Journaux binaires verrouillés sur le site distant"><img src="assets/img/projects/sauvegarde-linux/07-binlogs-verrouilles-hors-site.png" alt="Stratégie de sauvegarde complète, journaux binaires verrouillés sur le site distant" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/08-rrsync-suppression-refusee.png" data-caption="Stratégie de sauvegarde complète — Effacement des journaux refusé par rrsync"><img src="assets/img/projects/sauvegarde-linux/08-rrsync-suppression-refusee.png" alt="Stratégie de sauvegarde complète, effacement des journaux refusé par rrsync" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/10-annulation-attaque-borg.png" data-caption="Stratégie de sauvegarde complète — Annulation des suppressions de l'attaquant"><img src="assets/img/projects/sauvegarde-linux/10-annulation-attaque-borg.png" alt="Stratégie de sauvegarde complète, annulation des suppressions de l'attaquant" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/12-test-arret-brutal.png" data-caption="Stratégie de sauvegarde complète — Arrêt brutal : 4 min 02 s de perte"><img src="assets/img/projects/sauvegarde-linux/12-test-arret-brutal.png" alt="Stratégie de sauvegarde complète, arrêt brutal : 4 min 02 s de perte" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/13-restauration-site-distant.png" data-caption="Stratégie de sauvegarde complète — Reconstruction depuis le site distant en 655 s"><img src="assets/img/projects/sauvegarde-linux/13-restauration-site-distant.png" alt="Stratégie de sauvegarde complète, reconstruction depuis le site distant en 655 s" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/14-pare-feu-nftables.png" data-caption="Stratégie de sauvegarde complète — Règles du pare-feu nftables"><img src="assets/img/projects/sauvegarde-linux/14-pare-feu-nftables.png" alt="Stratégie de sauvegarde complète, règles du pare-feu nftables" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/15-iperf3-20-mbits.png" data-caption="Stratégie de sauvegarde complète — iperf3 : 1,36 Gbit/s sans limite, 19,1 Mbit/s avec"><img src="assets/img/projects/sauvegarde-linux/15-iperf3-20-mbits.png" alt="Stratégie de sauvegarde complète, iperf3 : 1,36 Gbit/s sans limite, 19,1 Mbit/s avec" loading="lazy" decoding="async"></button>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+            </div>
+
+            <h3 class="group-title fade-in">Autres réalisations & TP</h3>
+            <div class="projects-grid projects-grid--compact">
+                <article class="project-card project-card--compact fade-in">
+                    <div class="project-body">
+                        <h3>Stockage Linux : RAID, LVM et quotas</h3>
+                        <p>TP d'administration systèmes (Master 1 SI, équipe de 3) sous Debian 12 : RAID 1 avec disque de secours, LVM agrandi à chaud, snapshots et quotas, avec des pannes provoquées puis diagnostiquées.</p>
+                        <div class="project-meta">
+                            <span>Debian 12</span>
+                            <span>mdadm</span>
+                            <span>LVM</span>
+                            <span>XFS</span>
+                            <span>Quotas</span>
+                        </div>
+                    </div>
+                    <div class="project-gallery">
+                        <div class="gallery-thumbs">
+                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/01-panne-raid-reconstruction.png" data-caption="Stockage Linux — Panne simulée d'un disque et reconstruction automatique sur le disque de secours"><img src="assets/img/projects/stockage-raid-lvm/01-panne-raid-reconstruction.png" alt="Stockage Linux, panne simulée d'un disque et reconstruction automatique sur le disque de secours" loading="lazy" decoding="async"></button>
+                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/04-agrandissement-a-chaud.png" data-caption="Stockage Linux — Agrandissement à chaud de lv_web de 1 à 2 Gio (XFS)"><img src="assets/img/projects/stockage-raid-lvm/04-agrandissement-a-chaud.png" alt="Stockage Linux, agrandissement à chaud de lv_web de 1 à 2 Gio (XFS)" loading="lazy" decoding="async"></button>
+                        </div>
+                        <details class="gallery-more">
+                            <summary>Voir toutes les captures (14)</summary>
+                            <div class="gallery-thumbs">
                                 <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/02-creation-raid1.png" data-caption="Stockage Linux — Création du RAID 1 md0 avec disque de secours"><img src="assets/img/projects/stockage-raid-lvm/02-creation-raid1.png" alt="Stockage Linux, création du RAID 1 md0 avec disque de secours" loading="lazy" decoding="async"></button>
                                 <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/03-reintegration-disque-secours.png" data-caption="Stockage Linux — Disque retiré puis réintégré comme nouveau secours"><img src="assets/img/projects/stockage-raid-lvm/03-reintegration-disque-secours.png" alt="Stockage Linux, disque retiré puis réintégré comme nouveau secours" loading="lazy" decoding="async"></button>
-                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/04-agrandissement-a-chaud.png" data-caption="Stockage Linux — Agrandissement à chaud de lv_web de 1 à 2 Gio (XFS)"><img src="assets/img/projects/stockage-raid-lvm/04-agrandissement-a-chaud.png" alt="Stockage Linux, agrandissement à chaud de lv_web de 1 à 2 Gio (XFS)" loading="lazy" decoding="async"></button>
                                 <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/05-snapshot-lvm.png" data-caption="Stockage Linux — Snapshot LVM puis suppression du fichier"><img src="assets/img/projects/stockage-raid-lvm/05-snapshot-lvm.png" alt="Stockage Linux, snapshot LVM puis suppression du fichier" loading="lazy" decoding="async"></button>
                                 <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/06-restauration-snapshot.png" data-caption="Stockage Linux — Restauration du fichier depuis le snapshot"><img src="assets/img/projects/stockage-raid-lvm/06-restauration-snapshot.png" alt="Stockage Linux, restauration du fichier depuis le snapshot" loading="lazy" decoding="async"></button>
                                 <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/07-lvreduce-refuse.png" data-caption="Stockage Linux — Réduction d'un volume XFS refusée"><img src="assets/img/projects/stockage-raid-lvm/07-lvreduce-refuse.png" alt="Stockage Linux, réduction d'un volume XFS refusée" loading="lazy" decoding="async"></button>
@@ -698,58 +559,77 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                                 <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/13-swap-swappiness.png" data-caption="Stockage Linux — Fichier de swap et swappiness à 10"><img src="assets/img/projects/stockage-raid-lvm/13-swap-swappiness.png" alt="Stockage Linux, fichier de swap et swappiness à 10" loading="lazy" decoding="async"></button>
                                 <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/14-verification-fstab.png" data-caption="Stockage Linux — Vérification finale de fstab : 0 erreur"><img src="assets/img/projects/stockage-raid-lvm/14-verification-fstab.png" alt="Stockage Linux, vérification finale de fstab : 0 erreur" loading="lazy" decoding="async"></button>
                             </div>
+                        </details>
+                    </div>
+                </article>
+                <article class="project-card project-card--compact fade-in">
+                    <div class="project-body">
+                        <h3>Buntu Ligeey</h3>
+                        <p>Application de bureau développée en Java pour la gestion et le suivi d'activités professionnelles.</p>
+                        <div class="project-meta">
+                            <span>Java</span>
+                            <span>JavaFX</span>
                         </div>
-                    </article>
-                </div>
+                    </div>
+                    <div class="project-gallery">
+                        <div class="gallery-thumbs">
+                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/buntu-ligeey/01-interface-dashboard-admin.png" data-caption="Buntu Ligeey — Tableau de bord administrateur"><img src="assets/img/projects/buntu-ligeey/01-interface-dashboard-admin.png" alt="Buntu Ligeey, tableau de bord administrateur" loading="lazy" decoding="async"></button>
+                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/buntu-ligeey/02-interface-dashboard-talent.png" data-caption="Buntu Ligeey — Tableau de bord talent"><img src="assets/img/projects/buntu-ligeey/02-interface-dashboard-talent.png" alt="Buntu Ligeey, tableau de bord talent" loading="lazy" decoding="async"></button>
+                        </div>
+                    </div>
+                </article>
             </div>
-        </section>
+        </div>
+    </section>
 
-    <!-- Témoignages -->
-    <!-- Témoignages génériques et anonymisés, à remplacer par de vrais retours utilisateurs SamaAmicale dès qu'ils sont disponibles -->
-    <section class="section section-alt" id="temoignages">
+    <!-- Témoignages : section masquée (attribut hidden) tant que les retours ne sont pas nominatifs.
+         Pour la réafficher : remplacer chaque [Prénom Nom — Poste, Nom de l'amicale] par une vraie
+         signature validée par la personne, retirer hidden, remettre le lien dans le menu
+         et renuméroter les sections suivantes. -->
+    <section class="section section-alt" id="temoignages" hidden>
         <div class="container">
             <div class="section-head fade-in"><span class="section-index">04</span><h2 class="section-title">Témoignages</h2><p class="section-lead">Retours d'utilisateurs de SamaAmicale.</p></div>
             <div class="testimonials-grid">
                 <article class="testimonial-card fade-in">
                     <p>La gestion des cotisations est enfin centralisée et transparente pour tous les membres de l'amicale.</p>
-                    <cite>Trésorier d'amicale, utilisateur SamaAmicale</cite>
+                    <cite>[Prénom Nom — Trésorier, Nom de l'amicale]</cite>
                 </article>
                 <article class="testimonial-card fade-in">
                     <p>Les votes en ligne ont simplifié nos prises de décision, plus besoin de convoquer une réunion physique pour chaque scrutin.</p>
-                    <cite>Présidente d'amicale, utilisatrice SamaAmicale</cite>
+                    <cite>[Prénom Nom — Présidente, Nom de l'amicale]</cite>
                 </article>
                 <article class="testimonial-card fade-in">
                     <p>L'inscription par QR code a nettement accéléré l'intégration des nouveaux membres.</p>
-                    <cite>Membre d'amicale, utilisateur SamaAmicale</cite>
+                    <cite>[Prénom Nom — Membre, Nom de l'amicale]</cite>
                 </article>
             </div>
         </div>
     </section>
 
     <!-- Vidéos -->
-    <section class="section" id="videos">
+    <section class="section section-alt" id="videos">
         <div class="container">
-            <div class="section-head fade-in"><span class="section-index">05</span><h2 class="section-title">Vidéos & Démos</h2><p class="section-lead">Mes réalisations en action.</p></div>
+            <div class="section-head fade-in"><span class="section-index">04</span><h2 class="section-title">Vidéos & Démos</h2><p class="section-lead">Maquettes interactives d'applications mobiles, en UI/UX.</p></div>
             <div class="videos-grid fade-in">
                 <div class="video-card">
                     <div class="video-wrapper">
-                        <video controls>
+                        <video controls preload="metadata">
                             <source src="assets/videos/WhatsApp Video 2026-08-26 at 20.02.03.mp4" type="video/mp4">
                             Votre navigateur ne supporte pas la vidéo HTML5.
                         </video>
                     </div>
-                    <h3>Démo vidéo 1</h3>
-                    <p>Découvrez mes réalisations en action</p>
+                    <h3>Maquette mobile : ndaanaan Institut</h3>
+                    <p>Inscription en 3 étapes et espace élève : cours, planning, paiements et documents.</p>
                 </div>
                 <div class="video-card">
                     <div class="video-wrapper">
-                        <video controls>
+                        <video controls preload="metadata">
                             <source src="assets/videos/WhatsApp Video 2026-08-31 at 14.26.25.mp4" type="video/mp4">
                             Votre navigateur ne supporte pas la vidéo HTML5.
                         </video>
                     </div>
-                    <h3>Démo vidéo 2</h3>
-                    <p>Découvrez mes réalisations en action</p>
+                    <h3>Maquette mobile : application communautaire de récitation</h3>
+                    <p>Fil de récitations, partage, défis et notifications d'activité.</p>
                 </div>
             </div>
         </div>
@@ -758,7 +638,7 @@ Alpha Oumar Diallo · Master 1 SI · UADB
     <!-- Contact -->
     <section class="section" id="contact">
         <div class="container">
-            <div class="section-head fade-in"><span class="section-index">06</span><h2 class="section-title">Contact</h2><p class="section-lead">Disponible pour un stage, une alternance ou un emploi. Réponse rapide sur WhatsApp ou par e-mail.</p></div>
+            <div class="section-head fade-in"><span class="section-index">05</span><h2 class="section-title">Contact</h2><p class="section-lead">Disponible pour un stage, une alternance ou un emploi, en développement comme en administration systèmes et cloud.</p></div>
             <div class="contact-panel fade-in">
                 <div class="contact-card">
                     <h3>Me contacter</h3>
@@ -787,7 +667,7 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                 </div>
                 <div class="contact-summary">
                     <h3>Disponibilité</h3>
-                    <p>Disponible immédiatement pour un stage, une alternance ou un emploi en développement web et logiciel. Ouvert au télétravail, au Sénégal comme à l'international. WhatsApp est le canal le plus rapide pour me joindre.</p>
+                    <p>Disponible immédiatement pour un stage, une alternance ou un emploi en développement web, mobile et logiciel, ou en administration systèmes, cloud AWS et DevOps. Ouvert au télétravail, au Sénégal comme à l'international. WhatsApp est le canal le plus rapide pour me joindre.</p>
                     <div class="contact-actions">
                         <a href="https://wa.me/221774954955" target="_blank" rel="noopener" class="button">Discuter sur WhatsApp</a>
                         <a href="mailto:alpha15diallo0@gmail.com" class="button-secondary">Envoyer un email</a>
@@ -826,6 +706,6 @@ Alpha Oumar Diallo · Master 1 SI · UADB
     <p class="lightbox-caption" id="lightbox-caption"></p>
 </div>
 
-<script src="script.js?v=20261215b" defer></script>
+<script src="script.js?v=20261215c" defer></script>
 </body>
 </html>
