@@ -44,7 +44,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261215d">
+<link rel="stylesheet" href="style.css?v=20261215e">
 
 <!-- Données structurées Schema.org : identité + projets, pour le rich snippet Google -->
 <script type="application/ld+json">
@@ -72,7 +72,7 @@
         "@type": "CollegeOrUniversity",
         "name": "Université Alioune Diop de Bambey (UADB)"
       },
-    "knowsAbout": ["Next.js", "React", "TypeScript", "React Native", "Laravel", "PHP", "Node.js", "PostgreSQL", "Prisma", "Socket.io", "Figma", "DevOps", "Cybersécurité", "AWS", "Administration Linux", "BorgBackup", "MariaDB", "nftables", "Oracle Database", "Python", "RAID", "LVM", "Analyse de données"],
+    "knowsAbout": ["Next.js", "React", "TypeScript", "React Native", "Laravel", "PHP", "Node.js", "PostgreSQL", "Prisma", "Socket.io", "Figma", "DevOps", "Cybersécurité", "AWS", "Administration Linux", "BorgBackup", "MariaDB", "nftables", "Flutter", "Oracle Database", "Python", "RAID", "LVM", "Analyse de données"],
       "sameAs": [
         "https://github.com/Dev-Alpha-Diallo",
         "https://www.linkedin.com/in/alpha-oumar-diallo-aa810b336/",
@@ -120,6 +120,14 @@
       "image": "https://alpha-oumar-diallo.vercel.app/assets/img/projects/sauvegarde-linux/01-architecture-deux-sites.png",
       "creator": { "@id": "https://alpha-oumar-diallo.vercel.app/#person" },
       "keywords": "Ubuntu Server, BorgBackup, MariaDB, LVM, S3 Object Lock, nftables, systemd"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Sy Veto",
+      "description": "Logiciel de caisse et de gestion Windows 100 % hors ligne pour une pharmacie vétérinaire : facturation, stock, clients, analyse et prévisions des ventes.",
+      "image": "https://alpha-oumar-diallo.vercel.app/assets/img/projects/sy-veto/01-accueil.png",
+      "creator": { "@id": "https://alpha-oumar-diallo.vercel.app/#person" },
+      "keywords": "Flutter, Dart, Riverpod, Drift, SQLite, Windows"
     },
     {
       "@type": "CreativeWork",
@@ -197,7 +205,7 @@ Alpha Oumar Diallo · Master 1 SI · UADB
 
 <span class="t-prompt">alpha@uadb:~$</span> cat stack.txt
 <span class="t-key">dev  </span> Next.js · React · TypeScript · Laravel
-       Node.js · Python · React Native
+       Node.js · Python · Flutter
 <span class="t-key">data </span> Oracle (DBA) · PostgreSQL · MariaDB
 <span class="t-key">infra</span> AWS · Linux · RAID/LVM · BorgBackup
        nftables · systemd · Nginx
@@ -216,7 +224,7 @@ Alpha Oumar Diallo · Master 1 SI · UADB
     <!-- À propos -->
     <section class="section" id="apropos">
         <div class="container">
-            <div class="section-head fade-in"><span class="section-index">01</span><h2 class="section-title">À propos</h2></div>
+            <div class="section-head fade-in"><span class="section-index">01</span><h2 class="section-title">À propos</h2><p class="section-lead">Mon parcours, ma formation et ce qui guide mon travail.</p></div>
             <div class="about-grid">
                 <div class="about-text fade-in">
                     <p>Étudiant en Master 1 Systèmes d'Information à l'UFR SATIC (UADB), je travaille sur deux volets complémentaires. En développement, je conçois des applications web et mobiles de bout en bout : modélisation BDD, interfaces Figma, développement et sécurité applicative. En administration, je déploie et exploite leur infrastructure : migration vers AWS avec haute disponibilité, stratégies de sauvegarde testées sous Linux, réseau et pare-feu.</p>
@@ -250,7 +258,7 @@ Alpha Oumar Diallo · Master 1 SI · UADB
     <!-- Compétences -->
     <section class="section section-alt" id="competences">
         <div class="container">
-            <div class="section-head fade-in"><span class="section-index">02</span><h2 class="section-title">Compétences</h2></div>
+            <div class="section-head fade-in"><span class="section-index">02</span><h2 class="section-title">Compétences</h2><p class="section-lead">Deux volets complémentaires : développer les applications et administrer l'infrastructure qui les fait tourner.</p></div>
             <h3 class="group-title fade-in">Développement</h3>
                 <p class="group-intro fade-in">Conception et réalisation d'applications web et mobiles, de la base de données à l'interface.</p>
                 <div class="skills-grid">
@@ -440,12 +448,13 @@ Alpha Oumar Diallo · Master 1 SI · UADB
     <!-- Projets -->
     <section class="section" id="projets">
         <div class="container">
-            <div class="section-head fade-in"><span class="section-index">03</span><h2 class="section-title">Projets</h2></div>
+            <div class="section-head fade-in"><span class="section-index">03</span><h2 class="section-title">Projets</h2><p class="section-lead">Des projets réels, avec ma part, les résultats mesurés et les captures qui le prouvent.</p></div>
             <h3 class="group-title fade-in">Développement</h3>
                 <div class="projects-grid">
                     <article class="project-card fade-in">
-                    <img src="assets/img/projects/douane-encheres-sn/01-interface-accueil.png" alt="Capture d'écran de la plateforme Douane Enchères SN" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
-                    <h3>Douane Enchères SN</h3>
+                        <img src="assets/img/projects/douane-encheres-sn/01-interface-accueil.png" alt="Capture d'écran de la plateforme Douane Enchères SN" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
+                        <div class="project-body">
+                            <h3>Douane Enchères SN</h3>
                     <p>Lead technique (projet de fin de licence) sur cette plateforme d'enchères en ligne de la Direction Générale des Douanes sénégalaise, conforme à l'Arrêté n°013712/MEFP/DGD/DRCI (2015). 6 rôles, enchères en temps réel via Socket.io, paiements CinetPay avec webhooks sécurisés par HMAC, vérification biométrique (face-api.js, Fingerprint.js). Monorepo réunissant le web et une application mobile React Native développée avec Expo (SDK 57, expo-router, socket.io-client).</p>
                     <div class="project-meta">
                         <span>Next.js 16</span>
@@ -459,7 +468,8 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                     <div class="project-links">
                         <a href="https://douane-encheres-sn.onrender.com" target="_blank" rel="noopener" class="project-link" aria-label="Voir le site de Douane Enchères SN">Voir le site ↗</a>
                     </div>
-                    <div class="project-gallery">
+                        </div>
+                        <div class="project-gallery">
                         <p class="project-gallery-label">Interface</p>
                         <div class="gallery-thumbs">
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/01-interface-accueil.png" data-caption="Douane Enchères SN — Page d'accueil"><img src="assets/img/projects/douane-encheres-sn/01-interface-accueil.png" alt="Douane Enchères SN, page d'accueil" loading="lazy" decoding="async"></button>
@@ -476,10 +486,11 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/douane-encheres-sn/09-modelisation-diagramme-classes.png" data-caption="Douane Enchères SN — Diagramme de classes"><img src="assets/img/projects/douane-encheres-sn/09-modelisation-diagramme-classes.png" alt="Diagramme de classes complet" loading="lazy" decoding="async"></button>
                         </div>
                     </div>
-                </article>
+                    </article>
                     <article class="project-card fade-in">
-                    <img src="assets/img/projects/samaamicale/03-interface-dashboard-tresorier.png" alt="Capture d'écran de la plateforme SamaAmicale" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
-                    <h3>SamaAmicale</h3>
+                        <img src="assets/img/projects/samaamicale/03-interface-dashboard-tresorier.png" alt="Capture d'écran de la plateforme SamaAmicale" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
+                        <div class="project-body">
+                            <h3>SamaAmicale</h3>
                     <p>Cofondateur et CTO de ce SaaS multi-tenant en production, destiné aux amicales étudiantes : gestion des cotisations, votes démocratiques, auto-inscription par QR code, et sécurité applicative durcie (protection IDOR, en-têtes CSP/HSTS).</p>
                     <div class="project-meta">
                         <span>Laravel 11</span>
@@ -491,7 +502,8 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                     <div class="project-links">
                         <a href="https://samaamicale.com" target="_blank" rel="noopener" class="project-link" aria-label="Voir le site de SamaAmicale">Voir le site ↗</a>
                     </div>
-                    <div class="project-gallery">
+                        </div>
+                        <div class="project-gallery">
                         <p class="project-gallery-label">Interface</p>
                         <div class="gallery-thumbs">
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/samaamicale/01-interface-accueil.png" data-caption="SamaAmicale — Page d'accueil"><img src="assets/img/projects/samaamicale/01-interface-accueil.png" alt="SamaAmicale, page d'accueil" loading="lazy" decoding="async"></button>
@@ -499,29 +511,61 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/samaamicale/03-interface-dashboard-tresorier.png" data-caption="SamaAmicale — Tableau de bord trésorier"><img src="assets/img/projects/samaamicale/03-interface-dashboard-tresorier.png" alt="SamaAmicale, tableau de bord trésorier" loading="lazy" decoding="async"></button>
                         </div>
                     </div>
-                </article>
+                    </article>
                     <article class="project-card fade-in">
-                    <img src="assets/img/projects/buntu-ligeey/01-interface-dashboard-admin.png" alt="Capture d'écran de l'application Buntu Ligeey" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
-                    <h3>Buntu Ligeey</h3>
+                        <img src="assets/img/projects/sy-veto/01-accueil.png" alt="Écran d'accueil du logiciel Sy Veto" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
+                        <div class="project-body">
+                            <h3>Sy Veto</h3>
+                    <p>Logiciel de caisse et de gestion pour une pharmacie vétérinaire en Guinée : application Windows 100 % hors ligne, sans compte ni abonnement. Facturation rapide au clavier, tickets imprimés et PDF, clients avec reste à payer, stock avec alertes, réception de marchandise et sauvegarde automatique.</p>
+                    <ul class="project-results">
+                        <li>Analyse calculée sur le poste, sans Internet : prévision des ventes sur 7 jours avec fourchette, quantités conseillées à l'achat, clients à relancer</li>
+                        <li>Code du propriétaire haché en PBKDF2-SHA256, accès bloqué après 5 essais faux</li>
+                        <li>Journal des actions scellé par une chaîne d'empreintes HMAC-SHA256 ; factures et paiements impossibles à modifier ou à effacer</li>
+                        <li>Plus de 370 tests automatisés et un installateur Windows</li>
+                    </ul>
+                    <div class="project-meta">
+                        <span>Flutter</span>
+                        <span>Dart</span>
+                        <span>Riverpod</span>
+                        <span>Drift (SQLite)</span>
+                        <span>PDF / impression</span>
+                        <span>Windows</span>
+                    </div>
+                        </div>
+                        <div class="project-gallery">
+                        <p class="project-gallery-label">Interface</p>
+                        <div class="gallery-thumbs">
+                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sy-veto/01-accueil.png" data-caption="Sy Veto — Accueil et tableau de bord"><img src="assets/img/projects/sy-veto/01-accueil.png" alt="Sy Veto, accueil et tableau de bord" loading="lazy" decoding="async"></button>
+                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sy-veto/02-nouvelle-facture.png" data-caption="Sy Veto — Nouvelle facture"><img src="assets/img/projects/sy-veto/02-nouvelle-facture.png" alt="Sy Veto, nouvelle facture" loading="lazy" decoding="async"></button>
+                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/sy-veto/03-analyse-previsions.png" data-caption="Sy Veto — Analyse et prévisions"><img src="assets/img/projects/sy-veto/03-analyse-previsions.png" alt="Sy Veto, analyse et prévisions" loading="lazy" decoding="async"></button>
+                        </div>
+                    </div>
+                    </article>
+                    <article class="project-card fade-in">
+                        <img src="assets/img/projects/buntu-ligeey/01-interface-dashboard-admin.png" alt="Capture d'écran de l'application Buntu Ligeey" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
+                        <div class="project-body">
+                            <h3>Buntu Ligeey</h3>
                     <p>Application de bureau développée en Java pour la gestion et le suivi d'activités professionnelles.</p>
                     <div class="project-meta">
                         <span>Java</span>
                         <span>JavaFX</span>
                     </div>
-                    <div class="project-gallery">
+                        </div>
+                        <div class="project-gallery">
                         <p class="project-gallery-label">Interface</p>
                         <div class="gallery-thumbs">
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/buntu-ligeey/01-interface-dashboard-admin.png" data-caption="Buntu Ligeey — Tableau de bord administrateur"><img src="assets/img/projects/buntu-ligeey/01-interface-dashboard-admin.png" alt="Buntu Ligeey, tableau de bord administrateur" loading="lazy" decoding="async"></button>
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/buntu-ligeey/02-interface-dashboard-talent.png" data-caption="Buntu Ligeey — Tableau de bord talent"><img src="assets/img/projects/buntu-ligeey/02-interface-dashboard-talent.png" alt="Buntu Ligeey, tableau de bord talent" loading="lazy" decoding="async"></button>
                         </div>
                     </div>
-                </article>
+                    </article>
                 </div>
                 <h3 class="group-title fade-in">Administration systèmes, réseaux & cloud</h3>
                 <div class="projects-grid">
                     <article class="project-card fade-in">
-                    <img src="assets/img/projects/cloud-aws-scolarite/02-architecture-haute-disponibilite.png" alt="Architecture haute disponibilité de l'application Scolarité sur AWS" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
-                    <h3>Migration AWS de Scolarité</h3>
+                        <img src="assets/img/projects/cloud-aws-scolarite/02-architecture-haute-disponibilite.png" alt="Architecture haute disponibilité de l'application Scolarité sur AWS" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
+                        <div class="project-body">
+                            <h3>Migration AWS de Scolarité</h3>
                     <p>Projet du module Virtualisation et Cloud (Master 1 SI, équipe de 5) : migration par étapes d'une application Node.js/MySQL vers AWS (eu-north-1), de l'EC2 unique (Rehost) aux services gérés RDS, S3 et Secrets Manager (Replatform), jusqu'à la haute disponibilité sur 2 zones, avec un site local hybride relié sans clé d'accès (IAM Roles Anywhere).</p>
                     <p><strong>Ma part (membre 5)</strong> : image dorée (AMI), modèle de lancement, groupe Auto Scaling de 2 à 4 VM et Application Load Balancer ; supervision CloudWatch (tableau de bord, 3 alarmes, e-mails SNS) ; tests de résilience et de charge ; estimation et suivi des coûts (FinOps) ; procédure de suppression complète.</p>
                     <ul class="project-results">
@@ -540,7 +584,8 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                         <span>CloudWatch / SNS</span>
                         <span>FinOps</span>
                     </div>
-                    <div class="project-gallery">
+                        </div>
+                        <div class="project-gallery">
                         <p class="project-gallery-label">Architecture</p>
                         <div class="gallery-thumbs">
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/01-etapes-migration.png" data-caption="Migration AWS de Scolarité — Étapes de la migration"><img src="assets/img/projects/cloud-aws-scolarite/01-etapes-migration.png" alt="Migration AWS de Scolarité, étapes de la migration" loading="lazy" decoding="async"></button>
@@ -562,10 +607,11 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/cloud-aws-scolarite/14-credits-consommes.png" data-caption="Migration AWS de Scolarité — Coût réel : 3,38 $ consommés sur 160 $"><img src="assets/img/projects/cloud-aws-scolarite/14-credits-consommes.png" alt="Migration AWS de Scolarité, coût réel : 3,38 $ consommés sur 160 $" loading="lazy" decoding="async"></button>
                         </div>
                     </div>
-                </article>
+                    </article>
                     <article class="project-card fade-in">
-                    <img src="assets/img/projects/sauvegarde-linux/01-architecture-deux-sites.png" alt="Architecture de sauvegarde sur deux sites" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
-                    <h3>Stratégie de sauvegarde complète</h3>
+                        <img src="assets/img/projects/sauvegarde-linux/01-architecture-deux-sites.png" alt="Architecture de sauvegarde sur deux sites" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
+                        <div class="project-body">
+                            <h3>Stratégie de sauvegarde complète</h3>
                     <p>Projet d'administration avancée des systèmes Linux (Master 1 SI, en binôme) : stratégie de sauvegarde conforme à la règle 3-2-1-1-0 pour une entreprise fictive, sur 5 VM Ubuntu Server réparties sur deux sites reliés par un routeur limité à 20 Mbit/s. Objectifs de perte (RPO) et de reprise (RTO) fixés à partir des besoins métier, puis prouvés par des tests chronométrés.</p>
                     <p><strong>Ma part</strong> : infrastructure, base MariaDB (journaux binaires, sauvegardes complètes et incrémentales, restauration à la seconde), BorgBackup en ajout seul depuis un instantané LVM, tests de restauration et de rançongiciel, routage, limitation de débit et filtrage nftables.</p>
                     <ul class="project-results">
@@ -584,7 +630,8 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                         <span>nftables / tc</span>
                         <span>Bash</span>
                     </div>
-                    <div class="project-gallery">
+                        </div>
+                        <div class="project-gallery">
                         <p class="project-gallery-label">Architecture</p>
                         <div class="gallery-thumbs">
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/01-architecture-deux-sites.png" data-caption="Stratégie de sauvegarde complète — Architecture des deux sites"><img src="assets/img/projects/sauvegarde-linux/01-architecture-deux-sites.png" alt="Stratégie de sauvegarde complète, architecture des deux sites" loading="lazy" decoding="async"></button>
@@ -610,10 +657,11 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/sauvegarde-linux/15-iperf3-20-mbits.png" data-caption="Stratégie de sauvegarde complète — iperf3 : 1,36 Gbit/s sans limite, 19,1 Mbit/s avec"><img src="assets/img/projects/sauvegarde-linux/15-iperf3-20-mbits.png" alt="Stratégie de sauvegarde complète, iperf3 : 1,36 Gbit/s sans limite, 19,1 Mbit/s avec" loading="lazy" decoding="async"></button>
                         </div>
                     </div>
-                </article>
+                    </article>
                     <article class="project-card fade-in">
                         <img src="assets/img/projects/stockage-raid-lvm/01-panne-raid-reconstruction.png" alt="Panne simulée d'un disque du RAID 1 et reconstruction sur le disque de secours" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
-                        <h3>Stockage Linux : RAID, LVM et quotas</h3>
+                        <div class="project-body">
+                            <h3>Stockage Linux : RAID, LVM et quotas</h3>
                         <p>Travaux pratiques du module Administration systèmes et réseaux (Master 1 SI, équipe de 3) sur Debian 12 : toute la chaîne du stockage d'un serveur, du partitionnement GPT jusqu'au durcissement, avec une panne de disque simulée et des pannes provoquées puis diagnostiquées.</p>
                         <ul class="project-results">
                             <li>RAID 1 avec disque de secours : panne simulée, reconstruction automatique en une trentaine de secondes</li>
@@ -630,6 +678,7 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                             <span>GPT / fstab</span>
                             <span>Quotas</span>
                             <span>tmpfs / swap</span>
+                        </div>
                         </div>
                         <div class="project-gallery">
                             <p class="project-gallery-label">Preuves de réalisation</p>
@@ -659,7 +708,7 @@ Alpha Oumar Diallo · Master 1 SI · UADB
     <!-- Témoignages génériques et anonymisés, à remplacer par de vrais retours utilisateurs SamaAmicale dès qu'ils sont disponibles -->
     <section class="section section-alt" id="temoignages">
         <div class="container">
-            <div class="section-head fade-in"><span class="section-index">04</span><h2 class="section-title">Témoignages</h2></div>
+            <div class="section-head fade-in"><span class="section-index">04</span><h2 class="section-title">Témoignages</h2><p class="section-lead">Retours d'utilisateurs de SamaAmicale.</p></div>
             <div class="testimonials-grid">
                 <article class="testimonial-card fade-in">
                     <p>La gestion des cotisations est enfin centralisée et transparente pour tous les membres de l'amicale.</p>
@@ -680,7 +729,7 @@ Alpha Oumar Diallo · Master 1 SI · UADB
     <!-- Vidéos -->
     <section class="section" id="videos">
         <div class="container">
-            <div class="section-head fade-in"><span class="section-index">05</span><h2 class="section-title">Vidéos & Démos</h2></div>
+            <div class="section-head fade-in"><span class="section-index">05</span><h2 class="section-title">Vidéos & Démos</h2><p class="section-lead">Mes réalisations en action.</p></div>
             <div class="videos-grid fade-in">
                 <div class="video-card">
                     <div class="video-wrapper">
@@ -709,7 +758,7 @@ Alpha Oumar Diallo · Master 1 SI · UADB
     <!-- Contact -->
     <section class="section" id="contact">
         <div class="container">
-            <div class="section-head fade-in"><span class="section-index">06</span><h2 class="section-title">Contact</h2></div>
+            <div class="section-head fade-in"><span class="section-index">06</span><h2 class="section-title">Contact</h2><p class="section-lead">Disponible pour un stage, une alternance ou un emploi. Réponse rapide sur WhatsApp ou par e-mail.</p></div>
             <div class="contact-panel fade-in">
                 <div class="contact-card">
                     <h3>Me contacter</h3>
