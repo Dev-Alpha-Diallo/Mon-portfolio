@@ -181,3 +181,28 @@ if (cvMenu) {
         }
     });
 }
+
+// Mode nuit : bascule, mémorisation du choix, et suivi du système tant qu'aucun choix n'est fait
+const themeToggle = document.querySelector('.theme-toggle');
+const root = document.documentElement;
+
+function applyTheme(theme) {
+    root.setAttribute('data-theme', theme);
+    const dark = theme === 'dark';
+    themeToggle?.setAttribute('aria-pressed', String(dark));
+    themeToggle?.setAttribute('aria-label', dark ? 'Activer le mode jour' : 'Activer le mode nuit');
+}
+
+applyTheme(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+
+themeToggle?.addEventListener('click', () => {
+    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    applyTheme(next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+});
+
+window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (event) => {
+    let saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (e) {}
+    if (!saved) applyTheme(event.matches ? 'dark' : 'light');
+});

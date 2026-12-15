@@ -18,6 +18,13 @@
   --accent-hover: #0b5e57;
   --accent-soft: #eef8f6;
   --accent-line: #b9e3dd;
+  --on-accent: #ffffff;
+
+  --header-bg: rgba(250, 250, 248, 0.88);
+  --grid-line: rgba(23, 32, 29, 0.045);
+  --glass: rgba(255, 255, 255, 0.95);
+  --tag-text: #3a4440;
+  --shadow-color: 23, 32, 29;
 
   --radius: 14px;
   --radius-sm: 8px;
@@ -31,6 +38,42 @@
   --header-h: 68px;
   --container: 1120px;
   --section-y: clamp(4rem, 8vw, 6rem);
+}
+
+/* Mode nuit : mêmes rôles de couleur, valeurs sombres. Le terminal reste identique. */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0d1412;
+  --bg-alt: #111a17;
+  --surface: #151f1c;
+  --surface-2: #1b2723;
+  --border: #26342f;
+  --border-strong: #34463f;
+  --text: #e5ece9;
+  --muted: #a5b2ad;
+  --dim: #7f8d88;
+
+  --accent: #2dd4bf;
+  --accent-hover: #5eead4;
+  --accent-soft: #12302b;
+  --accent-line: #1f5049;
+  --on-accent: #04201c;
+
+  --header-bg: rgba(13, 20, 18, 0.86);
+  --grid-line: rgba(229, 236, 233, 0.05);
+  --glass: rgba(21, 31, 28, 0.95);
+  --tag-text: #c3cec9;
+  --shadow-color: 0, 0, 0;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px -18px rgba(0, 0, 0, 0.6);
+}
+
+[data-theme="dark"] .terminal {
+  border-color: var(--border-strong);
+}
+
+[data-theme="dark"] .hero-portrait img {
+  border-color: var(--border-strong);
 }
 
 *,
@@ -101,7 +144,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(250, 250, 248, 0.88);
+  background: var(--header-bg);
   backdrop-filter: saturate(160%) blur(12px);
   -webkit-backdrop-filter: saturate(160%) blur(12px);
   border-bottom: 1px solid var(--border);
@@ -131,7 +174,7 @@ header {
   height: 34px;
   border-radius: 9px;
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   font-family: var(--font-mono);
   font-size: 0.78rem;
   font-weight: 500;
@@ -184,7 +227,54 @@ header {
 
 .nav-links a.nav-cta:hover {
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
+}
+
+.nav-links {
+  margin-left: auto;
+}
+
+.nav-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.theme-toggle svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.theme-toggle .icon-sun,
+[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+
+[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
 }
 
 .menu-button {
@@ -244,7 +334,7 @@ header {
 
 .button {
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   box-shadow: 0 6px 18px -8px rgba(15, 118, 110, 0.55);
 }
 
@@ -278,8 +368,8 @@ header {
   inset: 0;
   z-index: -1;
   background-image:
-    linear-gradient(rgba(23, 32, 29, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(23, 32, 29, 0.045) 1px, transparent 1px);
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
   background-size: 48px 48px;
   mask-image: radial-gradient(ellipse 75% 70% at 70% 30%, #000 20%, transparent 75%);
   -webkit-mask-image: radial-gradient(ellipse 75% 70% at 70% 30%, #000 20%, transparent 75%);
@@ -418,7 +508,7 @@ header {
   object-fit: cover;
   border-radius: 20px;
   border: 1px solid var(--border);
-  box-shadow: 0 24px 48px -24px rgba(23, 32, 29, 0.35);
+  box-shadow: 0 24px 48px -24px rgba(var(--shadow-color), 0.35);
 }
 
 .hero-portrait figcaption {
@@ -430,7 +520,7 @@ header {
   padding: 0.55rem 0.85rem;
   border: 1px solid var(--border);
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.95);
+  background: var(--glass);
   box-shadow: var(--shadow);
 }
 
@@ -554,7 +644,7 @@ header {
   border: 1px solid var(--border);
   border-radius: 12px;
   background: var(--surface);
-  box-shadow: 0 24px 48px -20px rgba(23, 32, 29, 0.3);
+  box-shadow: 0 24px 48px -20px rgba(var(--shadow-color), 0.3);
 }
 
 .cv-menu-list a {
@@ -821,7 +911,7 @@ header {
   background: var(--surface-2);
   font-family: var(--font-mono);
   font-size: 0.74rem;
-  color: #3a4440;
+  color: var(--tag-text);
 }
 
 /* ---------- Projets ---------- */
@@ -1491,7 +1581,7 @@ footer {
     padding: 0.75rem 1.5rem 1.25rem;
     background: var(--surface);
     border-bottom: 1px solid var(--border);
-    box-shadow: 0 20px 30px -20px rgba(23, 32, 29, 0.25);
+    box-shadow: 0 20px 30px -20px rgba(var(--shadow-color), 0.25);
     transform: translateY(-8px);
     opacity: 0;
     pointer-events: none;
