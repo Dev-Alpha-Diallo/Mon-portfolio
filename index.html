@@ -55,7 +55,7 @@
       "@type": "Person",
       "@id": "https://alpha-oumar-diallo.vercel.app/#person",
       "name": "Alpha Oumar Diallo",
-      "alternateName": ["Alpha Diallo", "Alpha", "L'alpha du tech"],
+      "alternateName": ["Alpha Diallo", "Alpha", "Mr Alpha"],
     "jobTitle": "Développeur Full-Stack Web & Mobile, Administrateur systèmes & Cloud, DevOps",
     "description": "Étudiant en Master 1 Systèmes d'Information (UFR SATIC, UADB), développeur full-stack web et mobile, administrateur systèmes, cloud AWS et DevOps, diplômé de la Licence DAA avec mention. Lead technique sur Douane Enchères SN et cofondateur/CTO de SamaAmicale.",
       "url": "https://alpha-oumar-diallo.vercel.app/",
@@ -72,7 +72,7 @@
         "@type": "CollegeOrUniversity",
         "name": "Université Alioune Diop de Bambey (UADB)"
       },
-    "knowsAbout": ["Next.js", "React", "TypeScript", "React Native", "Laravel", "PHP", "Node.js", "PostgreSQL", "Prisma", "Socket.io", "Figma", "DevOps", "Cybersécurité", "AWS", "Administration Linux", "BorgBackup", "MariaDB", "nftables"],
+    "knowsAbout": ["Next.js", "React", "TypeScript", "React Native", "Laravel", "PHP", "Node.js", "PostgreSQL", "Prisma", "Socket.io", "Figma", "DevOps", "Cybersécurité", "AWS", "Administration Linux", "BorgBackup", "MariaDB", "nftables", "Oracle Database", "Python", "RAID", "LVM", "Analyse de données"],
       "sameAs": [
         "https://github.com/Dev-Alpha-Diallo",
         "https://www.linkedin.com/in/alpha-oumar-diallo-aa810b336/",
@@ -99,13 +99,6 @@
     },
     {
       "@type": "CreativeWork",
-      "name": "Natt Bi",
-      "description": "Application de gestion de tontine académique développée en équipe de 4.",
-      "creator": { "@id": "https://alpha-oumar-diallo.vercel.app/#person" },
-      "keywords": "Laravel 11, PostgreSQL, Tailwind CSS, Alpine.js"
-    },
-    {
-      "@type": "CreativeWork",
       "name": "Buntu Ligeey",
       "description": "Application de bureau développée en Java pour la gestion et le suivi d'activités professionnelles.",
       "image": "https://alpha-oumar-diallo.vercel.app/assets/img/projects/buntu-ligeey/01-interface-dashboard-admin.png",
@@ -127,6 +120,14 @@
       "image": "https://alpha-oumar-diallo.vercel.app/assets/img/projects/sauvegarde-linux/01-architecture-deux-sites.png",
       "creator": { "@id": "https://alpha-oumar-diallo.vercel.app/#person" },
       "keywords": "Ubuntu Server, BorgBackup, MariaDB, LVM, S3 Object Lock, nftables, systemd"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Stockage Linux : RAID, LVM et quotas",
+      "description": "RAID 1 logiciel avec disque de secours et reconstruction après panne, LVM au-dessus du RAID avec agrandissement à chaud et snapshots, quotas utilisateurs et durcissement de fstab sous Debian 12.",
+      "image": "https://alpha-oumar-diallo.vercel.app/assets/img/projects/stockage-raid-lvm/01-panne-raid-reconstruction.png",
+      "creator": { "@id": "https://alpha-oumar-diallo.vercel.app/#person" },
+      "keywords": "Debian 12, mdadm, RAID 1, LVM, XFS, ext4, quotas, fstab"
     }
   ]
 }
@@ -171,7 +172,7 @@
                     <div><dt>2</dt><dd>plateformes en production</dd></div>
                     <div><dt>7,2 s</dt><dd>coupure max. lors de la perte d'une VM sur AWS</dd></div>
                     <div><dt>89 s</dt><dd>pour restaurer une base à la seconde près</dd></div>
-                    <div><dt>3 500+</dt><dd>abonnés à « L'alpha du tech »</dd></div>
+                    <div><dt>13 k</dt><dd>abonnés à « Mr Alpha », ma communauté tech</dd></div>
                 </dl>
             </div>
             <div class="hero-panel fade-in">
@@ -185,9 +186,10 @@ Alpha Oumar Diallo · Master 1 SI · UADB
 
 <span class="t-prompt">alpha@uadb:~$</span> cat stack.txt
 <span class="t-key">dev  </span> Next.js · React · TypeScript · Laravel
-       Node.js · React Native · PostgreSQL
-<span class="t-key">infra</span> AWS · Linux · BorgBackup · MariaDB
-       nftables · systemd · Nginx · Cloudflare
+       Node.js · Python · React Native
+<span class="t-key">data </span> Oracle (DBA) · PostgreSQL · MariaDB
+<span class="t-key">infra</span> AWS · Linux · RAID/LVM · BorgBackup
+       nftables · systemd · Nginx
 
 <span class="t-prompt">alpha@uadb:~$</span> systemctl status alpha
 <span class="t-ok">●</span> alpha.service · <span class="t-ok">active (running)</span>
@@ -207,7 +209,7 @@ Alpha Oumar Diallo · Master 1 SI · UADB
             <div class="about-grid">
                 <div class="about-text fade-in">
                     <p>Étudiant en Master 1 Systèmes d'Information à l'UFR SATIC (UADB), je travaille sur deux volets complémentaires. En développement, je conçois des applications web et mobiles de bout en bout : modélisation BDD, interfaces Figma, développement et sécurité applicative. En administration, je déploie et exploite leur infrastructure : migration vers AWS avec haute disponibilité, stratégies de sauvegarde testées sous Linux, réseau et pare-feu.</p>
-                    <p>Je suis lead technique sur deux projets en production : Douane Enchères SN, plateforme d'enchères gouvernementale pour la Douane sénégalaise, et SamaAmicale, SaaS national pour les amicales étudiantes dont je suis cofondateur et CTO. En parallèle, j'anime « L'alpha du tech », une communauté où je partage des contenus autour du développement et des architectures techniques.</p>
+                    <p>Je suis lead technique sur deux projets en production : Douane Enchères SN, plateforme d'enchères gouvernementale pour la Douane sénégalaise, et SamaAmicale, SaaS national pour les amicales étudiantes dont je suis cofondateur et CTO. En parallèle, j'anime « Mr Alpha », une communauté de 13 000 abonnés où je partage des contenus autour du développement et des architectures techniques.</p>
                     <div class="about-highlight">
                         <h3>Formation</h3>
                         <p class="formation-note">Licence obtenue avec <strong>mention</strong>. Toutes les matières validées en première session, aucun rattrapage sur l'ensemble du cursus.</p>
@@ -220,11 +222,11 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                         <p class="formation-note">Au programme du Master 1 SI : technologies cloud, virtualisation et cloud computing, administration de bases de données et bases de données réparties, administration systèmes et réseaux, concepts de la sécurité, systèmes répartis, architecture orientée services, POO avancée, intelligence artificielle et analyse de données, développement mobile.</p>
                     </div>
                     <div class="about-highlight">
-                        <h3>L'alpha du tech</h3>
+                        <h3>Mr Alpha</h3>
                         <ul>
-                            <li>Communauté technique de plus de 3500 abonnés</li>
+                            <li>Communauté technique de plus de 13 000 abonnés</li>
                             <li>Contenus autour du développement web, mobile et des architectures logicielles</li>
-                            <li>Partage d'expérience à partir de projets réels (Douane, SamaAmicale, Natt Bi...)</li>
+                            <li>Partage d'expérience à partir de projets réels (Douane Enchères SN, SamaAmicale, cloud AWS, administration Linux...)</li>
                         </ul>
                     </div>
                 </div>
@@ -267,13 +269,35 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                         <span class="tag">Node.js</span>
                         <span class="tag">Laravel 11</span>
                         <span class="tag">PHP 8</span>
-                        <span class="tag">Python/Django</span>
+                        <span class="tag">Python / Django</span>
                         <span class="tag">Java (POO)</span>
                         <span class="tag">API REST</span>
                         <span class="tag">WebSocket (Socket.io)</span>
                     </div>
                 </div>
                     <div class="skill-card fade-in">
+                    <h3>Data & IA (Python)</h3>
+                    <p>Traitement, analyse de données et premiers modèles d'intelligence artificielle.</p>
+                    <div class="skill-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Traitement et analyse de données</span>
+                        <span class="tag">Intelligence artificielle</span>
+                        <span class="tag">Algorithmique avancée & complexité</span>
+                    </div>
+                </div>
+                <div class="skill-card fade-in">
+                    <h3>Génie logiciel & architecture</h3>
+                    <p>Concevoir des systèmes d'entreprise robustes et maintenables.</p>
+                    <div class="skill-tags">
+                        <span class="tag">Méthodologies de développement</span>
+                        <span class="tag">POO avancée</span>
+                        <span class="tag">Architecture orientée services (SOA)</span>
+                        <span class="tag">Systèmes répartis</span>
+                        <span class="tag">Applications d'entreprise</span>
+                        <span class="tag">Développement ERP</span>
+                    </div>
+                </div>
+                <div class="skill-card fade-in">
                     <h3>Bases de données</h3>
                     <p>Modélisation et persistance des données.</p>
                     <div class="skill-tags">
@@ -350,7 +374,10 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                         <span class="tag">BorgBackup (append-only)</span>
                         <span class="tag">mariadb-backup</span>
                         <span class="tag">Restauration PITR (binlogs)</span>
-                        <span class="tag">LVM snapshots</span>
+                        <span class="tag">LVM (snapshots, extension à chaud)</span>
+                        <span class="tag">RAID logiciel (mdadm)</span>
+                        <span class="tag">ext4 / XFS, fstab</span>
+                        <span class="tag">Quotas</span>
                         <span class="tag">Stockage objet S3 (WORM)</span>
                         <span class="tag">rsync / rrsync</span>
                         <span class="tag">RPO / RTO</span>
@@ -358,6 +385,18 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                     </div>
                 </div>
                     <div class="skill-card fade-in">
+                    <h3>Administration de bases de données</h3>
+                    <p>Installation, sécurité, sauvegarde et restauration des SGBD en production.</p>
+                    <div class="skill-tags">
+                        <span class="tag">Oracle (DBA)</span>
+                        <span class="tag">MariaDB / MySQL</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">Comptes, rôles et privilèges</span>
+                        <span class="tag">Sauvegarde & restauration</span>
+                        <span class="tag">Bases de données réparties</span>
+                    </div>
+                </div>
+                <div class="skill-card fade-in">
                     <h3>Réseau</h3>
                     <p>Routage inter-sites, filtrage et segmentation des flux.</p>
                     <div class="skill-tags">
@@ -368,6 +407,8 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                         <span class="tag">netplan</span>
                         <span class="tag">iperf3</span>
                         <span class="tag">Security groups / ACL</span>
+                        <span class="tag">Concepts de sécurité</span>
+                        <span class="tag">IoT</span>
                     </div>
                 </div>
                     <div class="skill-card fade-in">
@@ -451,17 +492,6 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/samaamicale/02-interface-connexion.png" data-caption="SamaAmicale — Connexion"><img src="assets/img/projects/samaamicale/02-interface-connexion.png" alt="SamaAmicale, page de connexion" loading="lazy" decoding="async"></button>
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/samaamicale/03-interface-dashboard-tresorier.png" data-caption="SamaAmicale — Tableau de bord trésorier"><img src="assets/img/projects/samaamicale/03-interface-dashboard-tresorier.png" alt="SamaAmicale, tableau de bord trésorier" loading="lazy" decoding="async"></button>
                         </div>
-                    </div>
-                </article>
-                    <article class="project-card fade-in">
-                    <h3>Natt Bi</h3>
-                    <p>Développeur backend au sein d'une équipe de 4 (projet académique) : gestion de tontine académique avec migrations et modèles Eloquent, authentification via Laravel Breeze, et modélisation UML réalisée avec PowerAMC.</p>
-                    <div class="project-meta">
-                        <span>Laravel 11</span>
-                        <span>PostgreSQL</span>
-                        <span>Tailwind CSS</span>
-                        <span>Alpine.js</span>
-                        <span>Laravel Breeze</span>
                     </div>
                 </article>
                     <article class="project-card fade-in">
@@ -575,6 +605,46 @@ Alpha Oumar Diallo · Master 1 SI · UADB
                         </div>
                     </div>
                 </article>
+                    <article class="project-card fade-in">
+                        <img src="assets/img/projects/stockage-raid-lvm/01-panne-raid-reconstruction.png" alt="Panne simulée d'un disque du RAID 1 et reconstruction sur le disque de secours" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
+                        <h3>Stockage Linux : RAID, LVM et quotas</h3>
+                        <p>Travaux pratiques du module Administration systèmes et réseaux (Master 1 SI, équipe de 3) sur Debian 12 : toute la chaîne du stockage d'un serveur, du partitionnement GPT jusqu'au durcissement, avec une panne de disque simulée et des pannes provoquées puis diagnostiquées.</p>
+                        <ul class="project-results">
+                            <li>RAID 1 avec disque de secours : panne simulée, reconstruction automatique en une trentaine de secondes</li>
+                            <li>LVM au-dessus du RAID : volume XFS agrandi à chaud de 1 à 2 Gio, sans démontage</li>
+                            <li>Fichier supprimé restauré depuis un snapshot LVM</li>
+                            <li>Quotas par utilisateur : écriture bloquée à la limite dure de 60 Mio</li>
+                            <li>fstab vérifié avec findmnt --verify : 0 erreur ; swap et swappiness réglés</li>
+                        </ul>
+                        <div class="project-meta">
+                            <span>Debian 12</span>
+                            <span>mdadm (RAID 1)</span>
+                            <span>LVM</span>
+                            <span>ext4 / XFS</span>
+                            <span>GPT / fstab</span>
+                            <span>Quotas</span>
+                            <span>tmpfs / swap</span>
+                        </div>
+                        <div class="project-gallery">
+                            <p class="project-gallery-label">Preuves de réalisation</p>
+                            <div class="gallery-thumbs">
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/01-panne-raid-reconstruction.png" data-caption="Stockage Linux — Panne simulée d'un disque et reconstruction automatique sur le disque de secours"><img src="assets/img/projects/stockage-raid-lvm/01-panne-raid-reconstruction.png" alt="Stockage Linux, panne simulée d'un disque et reconstruction automatique sur le disque de secours" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/02-creation-raid1.png" data-caption="Stockage Linux — Création du RAID 1 md0 avec disque de secours"><img src="assets/img/projects/stockage-raid-lvm/02-creation-raid1.png" alt="Stockage Linux, création du RAID 1 md0 avec disque de secours" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/03-reintegration-disque-secours.png" data-caption="Stockage Linux — Disque retiré puis réintégré comme nouveau secours"><img src="assets/img/projects/stockage-raid-lvm/03-reintegration-disque-secours.png" alt="Stockage Linux, disque retiré puis réintégré comme nouveau secours" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/04-agrandissement-a-chaud.png" data-caption="Stockage Linux — Agrandissement à chaud de lv_web de 1 à 2 Gio (XFS)"><img src="assets/img/projects/stockage-raid-lvm/04-agrandissement-a-chaud.png" alt="Stockage Linux, agrandissement à chaud de lv_web de 1 à 2 Gio (XFS)" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/05-snapshot-lvm.png" data-caption="Stockage Linux — Snapshot LVM puis suppression du fichier"><img src="assets/img/projects/stockage-raid-lvm/05-snapshot-lvm.png" alt="Stockage Linux, snapshot LVM puis suppression du fichier" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/06-restauration-snapshot.png" data-caption="Stockage Linux — Restauration du fichier depuis le snapshot"><img src="assets/img/projects/stockage-raid-lvm/06-restauration-snapshot.png" alt="Stockage Linux, restauration du fichier depuis le snapshot" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/07-lvreduce-refuse.png" data-caption="Stockage Linux — Réduction d'un volume XFS refusée"><img src="assets/img/projects/stockage-raid-lvm/07-lvreduce-refuse.png" alt="Stockage Linux, réduction d'un volume XFS refusée" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/08-volumes-logiques.png" data-caption="Stockage Linux — Volumes logiques finaux"><img src="assets/img/projects/stockage-raid-lvm/08-volumes-logiques.png" alt="Stockage Linux, volumes logiques finaux" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/09-quota-depasse.png" data-caption="Stockage Linux — Quotas : limite douce dépassée puis limite dure atteinte"><img src="assets/img/projects/stockage-raid-lvm/09-quota-depasse.png" alt="Stockage Linux, quotas : limite douce dépassée puis limite dure atteinte" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/10-rapport-quotas.png" data-caption="Stockage Linux — Rapport de quotas avec délai de grâce"><img src="assets/img/projects/stockage-raid-lvm/10-rapport-quotas.png" alt="Stockage Linux, rapport de quotas avec délai de grâce" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/11-oom-killer.png" data-caption="Stockage Linux — Diagnostic : processus tué par l'OOM killer"><img src="assets/img/projects/stockage-raid-lvm/11-oom-killer.png" alt="Stockage Linux, diagnostic : processus tué par l'OOM killer" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/12-disque-plein-dd.png" data-caption="Stockage Linux — Remplissage du disque avec dd puis libération"><img src="assets/img/projects/stockage-raid-lvm/12-disque-plein-dd.png" alt="Stockage Linux, remplissage du disque avec dd puis libération" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/13-swap-swappiness.png" data-caption="Stockage Linux — Fichier de swap et swappiness à 10"><img src="assets/img/projects/stockage-raid-lvm/13-swap-swappiness.png" alt="Stockage Linux, fichier de swap et swappiness à 10" loading="lazy" decoding="async"></button>
+                                <button type="button" class="gallery-thumb" data-full="assets/img/projects/stockage-raid-lvm/14-verification-fstab.png" data-caption="Stockage Linux — Vérification finale de fstab : 0 erreur"><img src="assets/img/projects/stockage-raid-lvm/14-verification-fstab.png" alt="Stockage Linux, vérification finale de fstab : 0 erreur" loading="lazy" decoding="async"></button>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
