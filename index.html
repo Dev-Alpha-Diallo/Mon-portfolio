@@ -41,7 +41,10 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 
-<link rel="stylesheet" href="style.css?v=20260809a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css?v=20261215a">
 
 <!-- Données structurées Schema.org : identité + projets, pour le rich snippet Google -->
 <script type="application/ld+json">
@@ -98,7 +101,6 @@
       "@type": "CreativeWork",
       "name": "Natt Bi",
       "description": "Application de gestion de tontine académique développée en équipe de 4.",
-      "image": "https://alpha-oumar-diallo.vercel.app/assets/img/projects/natt-bi/01-interface-accueil.png",
       "creator": { "@id": "https://alpha-oumar-diallo.vercel.app/#person" },
       "keywords": "Laravel 11, PostgreSQL, Tailwind CSS, Alpine.js"
     },
@@ -134,18 +136,20 @@
 
 <header>
     <nav class="navbar" aria-label="Navigation principale">
-        <div class="brand">Alpha Oumar <span>Diallo</span></div>
+        <a href="#accueil" class="brand" aria-label="Alpha Oumar Diallo, retour en haut">
+            <span class="brand-mark" aria-hidden="true">AD</span>
+            <span class="brand-name">Alpha Oumar <span>Diallo</span></span>
+        </a>
         <button class="menu-button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
             <span></span>
         </button>
         <ul class="nav-links" id="nav-links">
-            <li><a href="#accueil">Accueil</a></li>
             <li><a href="#apropos">À propos</a></li>
             <li><a href="#competences">Compétences</a></li>
             <li><a href="#projets">Projets</a></li>
             <li><a href="#temoignages">Témoignages</a></li>
             <li><a href="#videos">Vidéos</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#contact" class="nav-cta">Me contacter</a></li>
         </ul>
     </nav>
 </header>
@@ -156,27 +160,41 @@
     <section class="hero" id="accueil">
         <div class="container hero-grid">
             <div class="hero-copy fade-in">
-                <h1>Bonjour, je suis <strong>Alpha Oumar Diallo</strong></h1>
-                <p class="lead">Étudiant en Master 1 Systèmes d'Information à l'UFR SATIC (Université Alioune Diop de Bambey), développeur Full-Stack Web & Mobile, administrateur systèmes, cloud AWS & DevOps, diplômé de la Licence Développement et Administration d'Applications avec mention. Lead technique sur Douane Enchères SN et cofondateur & CTO de SamaAmicale, deux projets en production.</p>
+                <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>Disponible pour un stage, une alternance ou un emploi</p>
+                <h1>Alpha Oumar Diallo<span class="hero-sub">Je développe des applications <em>et</em> j'administre l'infrastructure qui les fait tourner.</span></h1>
+                <p class="lead">Étudiant en Master 1 Systèmes d'Information à l'UFR SATIC (Université Alioune Diop de Bambey). Développeur full-stack web et mobile, administrateur systèmes, cloud AWS et DevOps. Lead technique sur Douane Enchères SN et cofondateur & CTO de SamaAmicale, deux plateformes en production.</p>
                 <div class="hero-actions">
                     <a href="#projets" class="button">Voir mes projets</a>
                     <a href="assets/cv/Architecte &amp; Développeur Full-Stack – Profil Professionnel Moderne.pdf" download="CV-Alpha-Oumar-Diallo.pdf" class="button-secondary">Télécharger mon CV</a>
-                    <a href="#contact" class="button-secondary">Me contacter</a>
                 </div>
+                <dl class="hero-stats">
+                    <div><dt>2</dt><dd>plateformes en production</dd></div>
+                    <div><dt>7,2 s</dt><dd>coupure max. lors de la perte d'une VM sur AWS</dd></div>
+                    <div><dt>89 s</dt><dd>pour restaurer une base à la seconde près</dd></div>
+                    <div><dt>3 500+</dt><dd>abonnés à « L'alpha du tech »</dd></div>
+                </dl>
             </div>
             <div class="hero-panel fade-in">
-                <div class="hero-panel-content">
-                    <span class="hero-tag">Disponible pour discuter de nouvelles missions</span>
-                    <div class="hero-card">
-                        <strong>De l'architecture backend à l'interface</strong>
-                        <p>Je conçois et développe des plateformes en production, et j'administre leur infrastructure : cloud AWS, sauvegarde, réseau et sécurité.</p>
+                <div class="terminal" role="img" aria-label="Terminal présentant le profil : développeur full-stack et administrateur systèmes et cloud, lead technique de Douane Enchères SN et CTO de SamaAmicale">
+                    <div class="terminal-bar" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                        <p>alpha@uadb: ~</p>
                     </div>
-                    <div class="hero-badges">
-                        <div class="hero-badge">Master 1 Systèmes d'Information, UADB</div>
-                        <div class="hero-badge">Lead technique, Douane Enchères SN</div>
-                        <div class="hero-badge">Cofondateur et CTO, SamaAmicale</div>
-                        <div class="hero-badge">Bambey / Thiès, Sénégal</div>
-                    </div>
+                    <pre class="terminal-body" aria-hidden="true"><span class="t-prompt">alpha@uadb:~$</span> whoami
+Alpha Oumar Diallo · Master 1 SI · UADB
+
+<span class="t-prompt">alpha@uadb:~$</span> cat stack.txt
+<span class="t-key">dev  </span> Next.js · React · TypeScript · Laravel
+       Node.js · React Native · PostgreSQL
+<span class="t-key">infra</span> AWS · Linux · BorgBackup · MariaDB
+       nftables · systemd · Nginx · Cloudflare
+
+<span class="t-prompt">alpha@uadb:~$</span> systemctl status alpha
+<span class="t-ok">●</span> alpha.service · <span class="t-ok">active (running)</span>
+  ├─ Douane Enchères SN   <span class="t-dim">lead technique</span>
+  ├─ SamaAmicale          <span class="t-dim">cofondateur · CTO</span>
+  └─ Bambey / Thiès, Sénégal
+<span class="t-prompt">alpha@uadb:~$</span> <span class="t-cursor"></span></pre>
                 </div>
             </div>
         </div>
@@ -185,7 +203,7 @@
     <!-- À propos -->
     <section class="section" id="apropos">
         <div class="container">
-            <h2 class="section-title fade-in">À propos</h2>
+            <div class="section-head fade-in"><span class="section-index">01</span><h2 class="section-title">À propos</h2></div>
             <div class="about-grid">
                 <div class="about-text fade-in">
                     <p>Étudiant en Master 1 Systèmes d'Information à l'UFR SATIC (UADB), je travaille sur deux volets complémentaires. En développement, je conçois des applications web et mobiles de bout en bout : modélisation BDD, interfaces Figma, développement et sécurité applicative. En administration, je déploie et exploite leur infrastructure : migration vers AWS avec haute disponibilité, stratégies de sauvegarde testées sous Linux, réseau et pare-feu.</p>
@@ -224,7 +242,7 @@
     <!-- Compétences -->
     <section class="section section-alt" id="competences">
         <div class="container">
-            <h2 class="section-title fade-in">Compétences</h2>
+            <div class="section-head fade-in"><span class="section-index">02</span><h2 class="section-title">Compétences</h2></div>
             <h3 class="group-title fade-in">Développement</h3>
                 <p class="group-intro fade-in">Conception et réalisation d'applications web et mobiles, de la base de données à l'interface.</p>
                 <div class="skills-grid">
@@ -375,7 +393,7 @@
     <!-- Projets -->
     <section class="section" id="projets">
         <div class="container">
-            <h2 class="section-title fade-in">Projets</h2>
+            <div class="section-head fade-in"><span class="section-index">03</span><h2 class="section-title">Projets</h2></div>
             <h3 class="group-title fade-in">Développement</h3>
                 <div class="projects-grid">
                     <article class="project-card fade-in">
@@ -393,7 +411,6 @@
                     </div>
                     <div class="project-links">
                         <a href="https://douane-encheres-sn.onrender.com" target="_blank" rel="noopener" class="project-link" aria-label="Voir le site de Douane Enchères SN">Voir le site ↗</a>
-                        <a href="#" class="project-link" aria-label="Voir Douane Enchères SN sur GitHub">Voir sur GitHub →</a>
                     </div>
                     <div class="project-gallery">
                         <p class="project-gallery-label">Interface</p>
@@ -426,7 +443,6 @@
                     </div>
                     <div class="project-links">
                         <a href="https://samaamicale.com" target="_blank" rel="noopener" class="project-link" aria-label="Voir le site de SamaAmicale">Voir le site ↗</a>
-                        <a href="#" class="project-link" aria-label="Voir SamaAmicale sur GitHub">Voir sur GitHub →</a>
                     </div>
                     <div class="project-gallery">
                         <p class="project-gallery-label">Interface</p>
@@ -438,7 +454,6 @@
                     </div>
                 </article>
                     <article class="project-card fade-in">
-                    <img src="assets/img/projects/natt-bi/01-interface-accueil.png" alt="Capture d'écran de la plateforme Natt Bi" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
                     <h3>Natt Bi</h3>
                     <p>Développeur backend au sein d'une équipe de 4 (projet académique) : gestion de tontine académique avec migrations et modèles Eloquent, authentification via Laravel Breeze, et modélisation UML réalisée avec PowerAMC.</p>
                     <div class="project-meta">
@@ -448,9 +463,6 @@
                         <span>Alpine.js</span>
                         <span>Laravel Breeze</span>
                     </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link" aria-label="Voir Natt Bi sur GitHub">Voir sur GitHub →</a>
-                    </div>
                 </article>
                     <article class="project-card fade-in">
                     <img src="assets/img/projects/buntu-ligeey/01-interface-dashboard-admin.png" alt="Capture d'écran de l'application Buntu Ligeey" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
@@ -459,9 +471,6 @@
                     <div class="project-meta">
                         <span>Java</span>
                         <span>JavaFX</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link" aria-label="Voir Buntu Ligeey sur GitHub">Voir sur GitHub →</a>
                     </div>
                     <div class="project-gallery">
                         <p class="project-gallery-label">Interface</p>
@@ -574,7 +583,7 @@
     <!-- Témoignages génériques et anonymisés, à remplacer par de vrais retours utilisateurs SamaAmicale dès qu'ils sont disponibles -->
     <section class="section section-alt" id="temoignages">
         <div class="container">
-            <h2 class="section-title fade-in">Témoignages</h2>
+            <div class="section-head fade-in"><span class="section-index">04</span><h2 class="section-title">Témoignages</h2></div>
             <div class="testimonials-grid">
                 <article class="testimonial-card fade-in">
                     <p>La gestion des cotisations est enfin centralisée et transparente pour tous les membres de l'amicale.</p>
@@ -595,7 +604,7 @@
     <!-- Vidéos -->
     <section class="section" id="videos">
         <div class="container">
-            <h2 class="section-title fade-in">Vidéos & Démos</h2>
+            <div class="section-head fade-in"><span class="section-index">05</span><h2 class="section-title">Vidéos & Démos</h2></div>
             <div class="videos-grid fade-in">
                 <div class="video-card">
                     <div class="video-wrapper">
@@ -624,7 +633,7 @@
     <!-- Contact -->
     <section class="section" id="contact">
         <div class="container">
-            <h2 class="section-title fade-in">Contact</h2>
+            <div class="section-head fade-in"><span class="section-index">06</span><h2 class="section-title">Contact</h2></div>
             <div class="contact-panel fade-in">
                 <div class="contact-card">
                     <h3>Me contacter</h3>
@@ -673,7 +682,14 @@
 </a>
 
 <footer>
-    <p>&copy; 2026 Alpha Oumar Diallo, Architecte & Développeur Full-Stack</p>
+    <div class="container footer-inner">
+        <p><span class="brand-mark" aria-hidden="true">AD</span> &copy; 2026 Alpha Oumar Diallo · Développeur full-stack & administrateur systèmes et cloud</p>
+        <nav aria-label="Liens du pied de page">
+            <a href="https://github.com/Dev-Alpha-Diallo" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/alpha-oumar-diallo-aa810b336/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="#accueil">Haut de page ↑</a>
+        </nav>
+    </div>
 </footer>
 
 <!-- Visionneuse des captures de projet (une seule instance, remplie en JS) -->
@@ -685,6 +701,6 @@
     <p class="lightbox-caption" id="lightbox-caption"></p>
 </div>
 
-<script src="script.js?v=20260807a" defer></script>
+<script src="script.js?v=20261215a" defer></script>
 </body>
 </html>
