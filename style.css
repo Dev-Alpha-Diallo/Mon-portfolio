@@ -423,7 +423,7 @@ header {
 
 .hero-portrait figcaption {
   position: absolute;
-  top: 1rem;
+  top: -1.9rem;
   left: -1.25rem;
   display: grid;
   gap: 0.1rem;
