@@ -299,7 +299,11 @@ header {
 .hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-  gap: clamp(2.5rem, 5vw, 4.5rem);
+  grid-template-areas:
+    "copy portrait"
+    "copy panel";
+  column-gap: clamp(2.5rem, 5vw, 4.5rem);
+  row-gap: 0;
   align-items: center;
 }
 
@@ -406,6 +410,64 @@ header {
 }
 
 /* Terminal */
+.hero-copy { grid-area: copy; }
+.hero-panel { grid-area: panel; position: relative; z-index: 1; margin-top: -1.75rem; }
+
+.hero-portrait {
+  grid-area: portrait;
+  position: relative;
+  width: min(100%, 330px);
+  margin: 0 auto;
+  align-self: end;
+}
+
+.hero-portrait::before {
+  content: "";
+  position: absolute;
+  inset: -14px;
+  z-index: -1;
+  border-radius: 34px;
+  background: radial-gradient(circle at 50% 40%, rgba(52, 211, 153, 0.28), transparent 70%);
+  filter: blur(18px);
+}
+
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 24px;
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 30px 60px -25px rgba(0, 0, 0, 0.8);
+  filter: saturate(0.92);
+}
+
+.hero-portrait figcaption {
+  position: absolute;
+  top: 1rem;
+  left: -1.25rem;
+  display: grid;
+  gap: 0.1rem;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  background: rgba(10, 13, 17, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.hero-portrait figcaption strong {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+}
+
+.hero-portrait figcaption span {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--accent);
+}
+
 .terminal {
   border-radius: var(--radius);
   border: 1px solid var(--border-strong);
@@ -625,43 +687,8 @@ header {
   border-top: 1px dashed var(--border-strong);
 }
 
-.about-photo-card {
-  position: sticky;
-  top: calc(var(--header-h) + 2rem);
-  padding: 0.75rem 0.75rem 1.4rem;
-  border: 1px solid var(--border);
-  border-radius: 20px;
-  background: var(--surface);
-  text-align: center;
-}
-
-.about-photo {
-  overflow: hidden;
-  border-radius: 14px;
-  aspect-ratio: 1;
-  margin-bottom: 1.2rem;
-  background: var(--surface-2);
-}
-
-.about-photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  filter: saturate(0.9);
-}
-
-.about-photo-card strong {
-  display: block;
-  font-family: var(--font-display);
-  font-size: 1.15rem;
-}
-
-.about-photo-card span {
-  display: block;
-  margin-top: 0.25rem;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  color: var(--muted);
+.about-aside .about-highlight:first-child {
+  margin-top: 0;
 }
 
 /* ---------- Compétences ---------- */
@@ -1241,10 +1268,54 @@ footer {
 @media (max-width: 1024px) {
   .hero-grid {
     grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "portrait"
+      "copy"
+      "panel";
+    row-gap: 2.5rem;
+  }
+
+  .hero-portrait {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    width: 100%;
+    margin: 0;
+  }
+
+  .hero-portrait::before {
+    inset: -10px auto -10px -10px;
+    width: 180px;
+  }
+
+  .hero-portrait img {
+    width: 160px;
+    flex-shrink: 0;
+    border-radius: 20px;
+  }
+
+  .hero-portrait figcaption {
+    position: static;
+    padding: 0;
+    border: 0;
+    background: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    gap: 0.3rem;
+  }
+
+  .hero-portrait figcaption strong {
+    display: none;
+  }
+
+  .hero-portrait figcaption span {
+    font-size: 0.8rem;
+    line-height: 1.6;
   }
 
   .hero-panel {
     max-width: 640px;
+    margin-top: 0;
   }
 
   .testimonials-grid {
@@ -1298,10 +1369,6 @@ footer {
     grid-template-columns: 1fr;
   }
 
-  .about-photo-card {
-    position: static;
-    max-width: 360px;
-  }
 
   .contact-summary {
     border-left: 0;
@@ -1334,7 +1401,25 @@ footer {
 
   /* Mise en page resserrée sur mobile */
   .hero-grid {
-    gap: 1.75rem;
+    row-gap: 1.6rem;
+  }
+
+  .hero-portrait {
+    gap: 1rem;
+  }
+
+  .hero-portrait::before {
+    width: 130px;
+  }
+
+  .hero-portrait img {
+    width: 112px;
+    border-radius: 18px;
+  }
+
+  .hero-portrait figcaption span {
+    font-size: 0.68rem;
+    line-height: 1.5;
   }
 
   .tag {
@@ -1386,10 +1471,6 @@ footer {
 
   .hero-stats dd {
     font-size: 0.78rem;
-  }
-
-  .hero-panel {
-    margin-top: 0.5rem;
   }
 
   .section {
@@ -1448,10 +1529,6 @@ footer {
     gap: 0.45rem;
   }
 
-  .about-photo-card {
-    max-width: 280px;
-    margin-inline: auto;
-  }
 
   .skills-grid,
   .projects-grid,
