@@ -69,7 +69,7 @@
         "@type": "CollegeOrUniversity",
         "name": "Université Alioune Diop de Bambey (UADB)"
       },
-    "knowsAbout": ["Next.js", "React", "TypeScript", "React Native", "Laravel", "PHP", "Node.js", "PostgreSQL", "Prisma", "Socket.io", "Figma", "DevOps", "Cybersécurité"],
+    "knowsAbout": ["Next.js", "React", "TypeScript", "React Native", "Laravel", "PHP", "Node.js", "PostgreSQL", "Prisma", "Socket.io", "Figma", "DevOps", "Cybersécurité", "AWS", "Administration Linux", "BorgBackup", "MariaDB", "nftables"],
       "sameAs": [
         "https://github.com/Dev-Alpha-Diallo",
         "https://www.linkedin.com/in/alpha-oumar-diallo-aa810b336/",
@@ -90,7 +90,7 @@
       "name": "SamaAmicale",
       "description": "SaaS multi-tenant en production pour la gestion des amicales étudiantes : cotisations, votes et auto-inscription par QR code.",
       "url": "https://samaamicale.com",
-      "image": "https://alpha-oumar-diallo.vercel.app/assets/img/projects/samaamicale/02-interface-dashboard-tresorier.png",
+      "image": "https://alpha-oumar-diallo.vercel.app/assets/img/projects/samaamicale/03-interface-dashboard-tresorier.png",
       "creator": { "@id": "https://alpha-oumar-diallo.vercel.app/#person" },
       "keywords": "Laravel 11, PostgreSQL, Supabase, Cloudflare, Tailwind CSS"
     },
@@ -194,6 +194,7 @@
                         <h3>Formation</h3>
                         <p class="formation-note">Licence obtenue avec <strong>mention</strong>. Toutes les matières validées en première session, aucun rattrapage sur l'ensemble du cursus.</p>
                         <ul>
+                            <li>Master 1 SI/SR, UFR SATIC, UADB (en cours, 2026-2027)</li>
                             <li>Licence DAA, UFR SATIC, UADB (2025-2026)</li>
                             <li>Baccalauréat série S, Lycée Malick Sy de Thiès (2022)</li>
                             <li>BFEM, CEM Mbour 2 (2018)</li>
@@ -257,6 +258,7 @@
                     <div class="skill-tags">
                         <span class="tag">PostgreSQL</span>
                         <span class="tag">MySQL</span>
+                        <span class="tag">MariaDB</span>
                         <span class="tag">Prisma ORM</span>
                         <span class="tag">Eloquent</span>
                         <span class="tag">Supabase</span>
@@ -274,6 +276,54 @@
                         <span class="tag">EAS Build</span>
                         <span class="tag">Cron-jobs</span>
                         <span class="tag">SSL/DNS</span>
+                        <span class="tag">systemd (services, timers)</span>
+                        <span class="tag">Vagrant / VirtualBox</span>
+                    </div>
+                </div>
+                <div class="skill-card fade-in">
+                    <h3>Cloud AWS</h3>
+                    <p>Migration d'applications vers AWS (Rehost, Replatform), haute disponibilité et maîtrise des coûts.</p>
+                    <div class="skill-tags">
+                        <span class="tag">EC2 / AMI</span>
+                        <span class="tag">VPC multi-zones</span>
+                        <span class="tag">Auto Scaling + ALB</span>
+                        <span class="tag">RDS MySQL</span>
+                        <span class="tag">S3 / Glacier</span>
+                        <span class="tag">IAM, MFA, Roles Anywhere</span>
+                        <span class="tag">Secrets Manager</span>
+                        <span class="tag">Session Manager</span>
+                        <span class="tag">CloudWatch / SNS</span>
+                        <span class="tag">CloudTrail</span>
+                        <span class="tag">FinOps</span>
+                        <span class="tag">Cloud hybride</span>
+                    </div>
+                </div>
+                <div class="skill-card fade-in">
+                    <h3>Administration Linux & Sauvegarde</h3>
+                    <p>Stratégies de sauvegarde 3-2-1-1-0, restauration testée et chronométrée, résistance aux rançongiciels.</p>
+                    <div class="skill-tags">
+                        <span class="tag">Debian / Ubuntu Server</span>
+                        <span class="tag">BorgBackup (append-only)</span>
+                        <span class="tag">mariadb-backup</span>
+                        <span class="tag">Restauration PITR (binlogs)</span>
+                        <span class="tag">LVM snapshots</span>
+                        <span class="tag">Stockage objet S3 (WORM)</span>
+                        <span class="tag">rsync / rrsync</span>
+                        <span class="tag">RPO / RTO</span>
+                        <span class="tag">Bash</span>
+                    </div>
+                </div>
+                <div class="skill-card fade-in">
+                    <h3>Réseau</h3>
+                    <p>Routage inter-sites, filtrage et segmentation des flux.</p>
+                    <div class="skill-tags">
+                        <span class="tag">Routage IP</span>
+                        <span class="tag">nftables / iptables</span>
+                        <span class="tag">NAT</span>
+                        <span class="tag">tc (limitation de débit)</span>
+                        <span class="tag">netplan</span>
+                        <span class="tag">iperf3</span>
+                        <span class="tag">Security groups / ACL</span>
                     </div>
                 </div>
                 <div class="skill-card fade-in">
@@ -356,7 +406,7 @@
                     </div>
                 </article>
                 <article class="project-card fade-in">
-                    <img src="assets/img/projects/samaamicale/02-interface-dashboard-tresorier.png" alt="Capture d'écran de la plateforme SamaAmicale" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
+                    <img src="assets/img/projects/samaamicale/03-interface-dashboard-tresorier.png" alt="Capture d'écran de la plateforme SamaAmicale" class="project-image" loading="lazy" decoding="async" onerror="this.remove()">
                     <h3>SamaAmicale</h3>
                     <p>Cofondateur et CTO de ce SaaS multi-tenant en production, destiné aux amicales étudiantes : gestion des cotisations, votes démocratiques, auto-inscription par QR code, et sécurité applicative durcie (protection IDOR, en-têtes CSP/HSTS).</p>
                     <div class="project-meta">
@@ -374,10 +424,8 @@
                         <p class="project-gallery-label">Interface</p>
                         <div class="gallery-thumbs">
                             <button type="button" class="gallery-thumb" data-full="assets/img/projects/samaamicale/01-interface-accueil.png" data-caption="SamaAmicale — Page d'accueil"><img src="assets/img/projects/samaamicale/01-interface-accueil.png" alt="SamaAmicale, page d'accueil" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/samaamicale/02-interface-dashboard-tresorier.png" data-caption="SamaAmicale — Tableau de bord trésorier"><img src="assets/img/projects/samaamicale/02-interface-dashboard-tresorier.png" alt="SamaAmicale, tableau de bord trésorier" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/samaamicale/03-interface-dashboard-tresorier-v1.png" data-caption="SamaAmicale — Tableau de bord trésorier (version antérieure)"><img src="assets/img/projects/samaamicale/03-interface-dashboard-tresorier-v1.png" alt="SamaAmicale, tableau de bord trésorier, version antérieure" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/samaamicale/04-interface-app-mobile-etudiant.png" data-caption="SamaAmicale — Application mobile étudiant"><img src="assets/img/projects/samaamicale/04-interface-app-mobile-etudiant.png" alt="SamaAmicale, application mobile étudiant" loading="lazy" decoding="async"></button>
-                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/samaamicale/05-interface-superadmin-analytics.png" data-caption="SamaAmicale — Analytics super-admin"><img src="assets/img/projects/samaamicale/05-interface-superadmin-analytics.png" alt="SamaAmicale, analytics super-admin" loading="lazy" decoding="async"></button>
+                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/samaamicale/02-interface-connexion.png" data-caption="SamaAmicale — Connexion"><img src="assets/img/projects/samaamicale/02-interface-connexion.png" alt="SamaAmicale, page de connexion" loading="lazy" decoding="async"></button>
+                            <button type="button" class="gallery-thumb" data-full="assets/img/projects/samaamicale/03-interface-dashboard-tresorier.png" data-caption="SamaAmicale — Tableau de bord trésorier"><img src="assets/img/projects/samaamicale/03-interface-dashboard-tresorier.png" alt="SamaAmicale, tableau de bord trésorier" loading="lazy" decoding="async"></button>
                         </div>
                     </div>
                 </article>
