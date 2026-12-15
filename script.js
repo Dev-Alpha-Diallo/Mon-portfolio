@@ -139,3 +139,17 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'ArrowLeft') lightboxPrev?.click();
   if (event.key === 'ArrowRight') lightboxNext?.click();
 });
+
+// Menu des CV : fermeture au clic extérieur et avec Échap
+const cvMenu = document.querySelector('.cv-menu');
+if (cvMenu) {
+    document.addEventListener('click', (event) => {
+        if (cvMenu.open && !cvMenu.contains(event.target)) cvMenu.open = false;
+    });
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && cvMenu.open) {
+            cvMenu.open = false;
+            cvMenu.querySelector('summary').focus();
+        }
+    });
+}
